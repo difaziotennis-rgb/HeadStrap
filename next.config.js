@@ -1,9 +1,6 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   reactStrictMode: true,
-  // Next would 308 "/clubbrain/" to "/clubbrain", which breaks the demo's
-  // relative CSS and JS. Middleware restores that redirect for every other path.
-  skipTrailingSlashRedirect: true,
   images: {
     remotePatterns: [
       {
