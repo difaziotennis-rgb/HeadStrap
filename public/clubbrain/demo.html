@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="robots" content="noindex" />
+  <title>SYNTHETIC Riverview desk</title>
+  <link rel="stylesheet" href="css/demo.css" />
+</head>
+<body>
+  <a class="skip" href="#chooser">Skip to the mode chooser</a>
+  <p class="banner">SAMPLE DATA, demo only, nothing is sent</p>
+  <header class="top">
+    <div>
+      <p class="eyebrow" id="place"></p>
+      <h1 id="club-name">Sample desk</h1>
+    </div>
+    <nav>
+      <a href="index.html">About this sample</a>
+      <button type="button" id="show-desk">Full replacement</button>
+      <button type="button" class="ghost" id="show-growth">Growth mode</button>
+    </nav>
+    <p id="claims" class="eyebrow"></p>
+  </header>
+  <main class="wrap">
+    <section class="panel" id="chooser">
+      <h2>This club picks a mode</h2>
+      <p>Growth mode sits on a booking export. Full replacement is this desk. Both stay available. This browser does not collect a name or a password.</p>
+      <button type="button" id="pick-full">Full replacement</button>
+      <button type="button" class="ghost" id="pick-growth">Growth mode</button>
+      <p><button type="button" id="tour-full">Start the full-replacement walkthrough</button>
+      <button type="button" class="ghost" id="tour-growth">Start the growth walkthrough</button></p>
+    </section>
+    <section id="desk" class="hidden">
+      <section class="panel" id="morning">
+        <h2>What the sample did, and what needs a person</h2>
+        <p id="summary"></p>
+        <p id="did"></p>
+      </section>
+      <section class="panel" id="lift">
+        <h2>Incremental lift this month</h2>
+        <p id="lift-amount" class="figure"></p>
+        <p class="muted">Sample: 4 summer weeks of a simulated club. Over a full simulated year, lift was not statistically clear. Real lift is measured at your club with a holdout group.</p>
+        <p id="lift-range"></p>
+        <p id="lift-linked"></p>
+        <p id="lift-sentence" class="muted"></p>
+      </section>
+      <section class="kpis" id="kpis"></section>
+      <section class="panel">
+        <h2>Court use by hour</h2>
+        <p class="muted">Played or no-show minutes divided by open minutes. Baked from the sample books.</p>
+        <div id="heatmap" class="heat"></div>
+      </section>
+      <section class="panel split">
+        <h2>Coach load</h2>
+        <div id="coaches"></div>
+        <h2>Morning brief</h2>
+        <pre id="brief"></pre>
+      </section>
+      <section class="panel" id="ask">
+        <h2>Ask Club Brain</h2>
+        <p class="muted">Answers were checked when this bundle was built. A question that is not on this list is not answered here.</p>
+        <p>
+          <button type="button" data-ask="fivek">How do we add $5k a month?</button>
+          <button type="button" class="ghost" data-ask="needs">What needs me today?</button>
+        </p>
+        <div id="plan"></div>
+      </section>
+      <section class="panel" id="queue">
+        <h2>Approval queue</h2>
+        <p class="muted">Approve and decline stay in this browser. Nothing is sent and nothing is booked.</p>
+        <div id="offers"></div>
+        <h2>Marketing drafts</h2>
+        <p class="muted">Queueing a draft here does not publish it.</p>
+        <div id="marketing"></div>
+      </section>
+      <section class="panel" id="inbox-panel">
+        <h2>Member inbox</h2>
+        <p class="muted">Drafts use the rate card. A complaint is not answered.</p>
+        <div id="inbox"></div>
+      </section>
+      <section class="panel" id="policy">
+        <h2>Permission matrix</h2>
+        <p>Payments, refunds, cancellations, and membership changes stay on explicit approval. Finance is read-only.</p>
+        <button type="button" id="show-refusal">Try to let finance move money</button>
+        <p id="refusal"></p>
+      </section>
+      <section class="panel" id="card">
+        <h2>Sample rate card</h2>
+        <p class="muted">Shown for a full member. This demo does not book a court.</p>
+        <div id="rates"></div>
+      </section>
+    </section>
+    <section id="growth" class="hidden">
+      <section class="panel">
+        <h2>Growth mode on a booking export</h2>
+        <p class="muted">The file is read-only. Writes are staged for staff. A re-read confirms only a row that came back in the file.</p>
+        <div id="growth-tasks"></div>
+        <button type="button" id="reread">Re-read the sample export</button>
+        <p id="reread-line"></p>
+        <div id="growth-notes"></div>
+      </section>
+    </section>
+  </main>
+  <aside id="tour" class="tour hidden" role="dialog" aria-labelledby="tour-step">
+    <p id="tour-step"></p>
+    <button type="button" id="tour-next">Next</button>
+    <button type="button" class="ghost" id="tour-stop">Close</button>
+  </aside>
+  <script src="data/club.js"></script>
+  <script src="js/demo.js"></script>
+</body>
+</html>

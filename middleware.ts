@@ -9,6 +9,15 @@ export function middleware(request: NextRequest) {
   const { pathname, search } = request.nextUrl;
   const host = request.headers.get("host");
 
+  // Keep Next's default "strip trailing slash" redirect. /clubbrain/ is the
+  // exception so the static demo's relative assets stay in that directory.
+  // Use a plain URL: NextURL would put the slash back from its trailingSlash flag.
+  if (pathname.length > 1 && pathname.endsWith("/") && pathname !== "/clubbrain/") {
+    const url = new URL(request.url);
+    url.pathname = pathname.replace(/\/+$/, "") || "/";
+    return NextResponse.redirect(url, 308);
+  }
+
   // Ellen’s domain: clean URLs at /, /shop, /about — internally /art/* (see matcher).
   if (isArtSiteHost(host)) {
     if (pathname.startsWith("/_next") || pathname.startsWith("/_vercel")) {
@@ -49,6 +58,14 @@ export function middleware(request: NextRequest) {
   // Demo link is intentionally inactive.
   if (pathname === "/demo" || pathname.startsWith("/demo/")) {
     return NextResponse.redirect(new URL("/", request.url));
+  }
+
+  // Static Club Brain sample. /clubbrain -> /clubbrain/ and that URL serves index.html.
+  if (pathname === "/clubbrain") {
+    return NextResponse.redirect(new URL(`/clubbrain/${search}`, request.url), 308);
+  }
+  if (pathname === "/clubbrain/") {
+    return NextResponse.rewrite(new URL(`/clubbrain/index.html${search}`, request.url));
   }
 
   // Private owner entry: /rtc (lowercase).
