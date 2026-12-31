@@ -1,0 +1,48 @@
+import type { Metadata } from "next";
+import Image from "next/image";
+import { CLUB } from "../club";
+
+export const metadata: Metadata = { title: "Facilities" };
+
+const SPACES = [
+  { image: "/erc/tennis.jpg", title: "Tennis courts", copy: "Four full indoor courts with dedicated space, lighting, and room behind the baseline." },
+  { image: "/erc/pickleball.jpg", title: "Pickleball courts", copy: "Four dedicated indoor pickleball courts, separate from tennis." },
+  { image: "/erc/lobby.jpg", title: "Lobby", copy: "Check in, meet a guest, and look straight onto the tennis courts." },
+  { image: "/erc/lounge.jpg", title: "Courtside lounge", copy: "Seating, kitchen, snack bar, and a place to wait between sessions." },
+  { image: "/erc/gallery.jpg", title: "Viewing gallery", copy: "Windows onto the courts, demo racquets, and room for parents during junior clinics." },
+  { image: "/erc/desk.jpg", title: "Front desk", copy: "Memberships, guest check-in, and the day’s schedule." },
+];
+
+export default function FacilitiesPage() {
+  return (
+    <main>
+      <section className="relative min-h-[40vh] overflow-hidden bg-[#14211b]">
+        <Image src="/erc/exterior.jpg" alt="Ellington Racquet Club building" fill priority className="object-cover opacity-70" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#14211b] to-transparent" />
+        <div className="relative mx-auto flex min-h-[40vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
+          <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">{CLUB.size}</p>
+          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">The club</h1>
+        </div>
+      </section>
+      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+        <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
+          An indoor racquet club in Ellington: four tennis courts, four pickleball courts, locker rooms, and a lounge
+          that makes a two-hour visit feel easy.
+        </p>
+        <div className="mt-10 grid gap-5 md:grid-cols-2">
+          {SPACES.map((space) => (
+            <article key={space.title} className="overflow-hidden border border-[#d9d1c1] bg-[#f7f3ea]">
+              <div className="relative aspect-[16/10]">
+                <Image src={space.image} alt={space.title} fill className="object-cover" />
+              </div>
+              <div className="p-5">
+                <h2 className="font-[family-name:var(--font-erc-display)] text-[26px]">{space.title}</h2>
+                <p className="mt-2 text-[14px] leading-relaxed text-[#4d5a52]">{space.copy}</p>
+              </div>
+            </article>
+          ))}
+        </div>
+      </section>
+    </main>
+  );
+}

@@ -1,66 +1,85 @@
 import type { Metadata } from "next";
-import { NewNav } from "./NewNav";
-import { SITE } from "./site";
+import Link from "next/link";
+import { Fraunces, Outfit } from "next/font/google";
+import { Nav } from "./Nav";
+import { Mark } from "./Mark";
+import { CLUB } from "./club";
+
+const display = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-erc-display",
+});
+
+const sans = Outfit({
+  subsets: ["latin"],
+  variable: "--font-erc-sans",
+});
 
 export const metadata: Metadata = {
   title: {
-    default: "DiFazio Tennis · Private lessons in Rhinebeck",
-    template: "%s · DiFazio Tennis",
+    default: "Ellington Racquet Club · Indoor tennis & pickleball",
+    template: "%s · Ellington Racquet Club",
   },
   description:
-    "Private tennis lessons with Derek DiFazio at Rhinebeck Tennis Club. Year-round coaching for juniors and adults in the Hudson Valley.",
-  openGraph: {
-    title: "DiFazio Tennis · Rhinebeck",
-    description: "Private tennis lessons with Derek DiFazio at Rhinebeck Tennis Club.",
-    type: "website",
-    locale: "en_US",
-  },
+    "Ellington Racquet Club: the indoor tennis and pickleball club for Ellington and the towns around it.",
 };
 
-export default function NewSiteLayout({ children }: { children: React.ReactNode }) {
+export default function ClubLayout({ children }: { children: React.ReactNode }) {
   return (
-    <div className="min-h-screen bg-[#f7f7f5] text-[#1a1a1a]">
-      <NewNav />
-      <div className="pb-20 md:pb-0">{children}</div>
-      <footer className="border-t border-[#e8e5df] bg-[#faf9f7]">
-        <div className="mx-auto grid max-w-6xl gap-8 px-4 py-10 sm:grid-cols-3 sm:px-6">
-          <div>
-            <p className="text-[10px] uppercase tracking-[0.18em] text-[#b0a99f]">{SITE.name}</p>
-            <p className="mt-2 text-[15px] font-medium">{SITE.coach}</p>
-            <p className="mt-1 text-[13px] leading-relaxed text-[#6b665e]">
-              {SITE.title} at {SITE.club}
+    <div
+      className={`${display.variable} ${sans.variable} min-h-screen bg-[#f4f0e6] font-[family-name:var(--font-erc-sans)] text-[#14211b]`}
+    >
+      <Nav />
+      {children}
+      <footer className="border-t border-[#d9d1c1] bg-[#14211b] text-[#e7dfd0]">
+        <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:grid-cols-4 sm:px-6">
+          <div className="sm:col-span-2">
+            <div className="flex items-center gap-3 text-[#d8c7a2]">
+              <Mark className="h-12 w-12" />
+              <p className="font-[family-name:var(--font-erc-display)] text-[26px] text-white">{CLUB.name}</p>
+            </div>
+            <p className="mt-4 max-w-sm text-[14px] leading-relaxed text-[#c9bfb0]">
+              Indoor tennis and pickleball for Ellington and the towns around it. A place to play well, feel welcome, and
+              come back.
             </p>
           </div>
           <div>
-            <p className="text-[10px] uppercase tracking-[0.18em] text-[#b0a99f]">Visit</p>
-            <a
-              href={SITE.mapsUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-2 block text-[13px] leading-relaxed text-[#6b665e] hover:text-[#1a1a1a]"
-            >
-              {SITE.address}
-              <br />
-              {SITE.city}
-            </a>
+            <p className="text-[10px] uppercase tracking-[0.22em] text-[#8fa396]">Club</p>
+            <div className="mt-3 flex flex-col gap-2 text-[13px]">
+              <Link href="/new/facilities" className="hover:text-white">
+                Facilities
+              </Link>
+              <Link href="/new/lessons" className="hover:text-white">
+                Private lessons
+              </Link>
+              <Link href="/new/events" className="hover:text-white">
+                Events
+              </Link>
+              <Link href="/new/about" className="hover:text-white">
+                About
+              </Link>
+              <Link href="/new/visit" className="hover:text-white">
+                Visit
+              </Link>
+            </div>
           </div>
           <div>
-            <p className="text-[10px] uppercase tracking-[0.18em] text-[#b0a99f]">Contact</p>
-            <a href={SITE.phoneHref} className="mt-2 block text-[13px] text-[#6b665e] hover:text-[#1a1a1a]">
-              {SITE.phone}
+            <p className="text-[10px] uppercase tracking-[0.22em] text-[#8fa396]">Visit</p>
+            <a href={CLUB.mapsUrl} target="_blank" rel="noopener noreferrer" className="mt-3 block text-[13px] hover:text-white">
+              {CLUB.address}
+              <br />
+              {CLUB.city}
             </a>
-            <a href={`mailto:${SITE.email}`} className="mt-1 block text-[13px] text-[#6b665e] hover:text-[#1a1a1a]">
-              {SITE.email}
+            <a href={CLUB.phoneHref} className="mt-2 block text-[13px] hover:text-white">
+              {CLUB.phone}
             </a>
-            <a
-              href={SITE.instagramUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="mt-1 block text-[13px] text-[#6b665e] hover:text-[#1a1a1a]"
-            >
-              {SITE.instagram}
+            <a href={`mailto:${CLUB.email}`} className="mt-1 block text-[13px] hover:text-white">
+              {CLUB.email}
             </a>
           </div>
+        </div>
+        <div className="border-t border-white/10 px-4 py-4 text-center text-[11px] tracking-wide text-[#8fa396]">
+          Design prototype · not the live club site
         </div>
       </footer>
     </div>
