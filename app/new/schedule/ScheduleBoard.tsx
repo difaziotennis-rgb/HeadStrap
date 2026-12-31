@@ -66,7 +66,7 @@ export function ScheduleBoard() {
               audience === value ? "border-[#14211b] bg-[#14211b] text-[#f4f0e6]" : "border-[#d9d1c1] text-[#4d5a52]"
             }`}
           >
-            {value === "all" ? "Everyone" : value === "junior" ? "Juniors" : "Adults"}
+            {value === "all" ? "All" : value === "junior" ? "Juniors" : "Adults"}
           </button>
         ))}
       </div>

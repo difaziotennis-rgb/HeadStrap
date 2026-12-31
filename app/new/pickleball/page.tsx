@@ -12,17 +12,17 @@ export default function PickleballPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#14211b] to-transparent" />
         <div className="relative mx-auto flex min-h-[42vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">Four dedicated courts</p>
-          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">Pickleball</h1>
+          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">Sunrise to league night</h1>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Open play is an easy first visit. Clinics raise the level. League night and mixers are where the club starts
-          to feel like yours. Junior pickleball sits beside the tennis pathway so families can share one home.
+          Open play at sunrise, and again at noon. A beginner clinic Monday night. League on Wednesday. A mixer Friday
+          after tennis. Juniors play after school on the same campus.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {[
-            { title: "Open play", copy: "Sunrise, midday, and evening sessions at a welcoming drop-in rate. Come once, then find your regular group." },
+            { title: "Open play", copy: "Sunrise, midday, and late sessions. $12 drop-in." },
             { title: "Clinics", copy: "Beginner through 4.0: dinking, resets, live ball, and doubles strategy." },
             { title: "League night", copy: "Wednesday league for 3.0+ players, plus weekend round robins and a Memorial Day classic." },
             { title: "Juniors and families", copy: "After-school pathway, Saturday junior pickleball, and a family hour on Saturdays." },

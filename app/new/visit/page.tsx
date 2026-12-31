@@ -9,8 +9,8 @@ export default function VisitPage() {
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
         kicker="Visit"
-        title="Come see the club"
-        copy="First visits are welcome. Walk the courts, meet the desk, and we will help you find a clinic, a court, or a social at your level."
+        title="Lower Butcher Road"
+        copy="Court shoes. A racquet or paddle from the desk if you need one. Spring hours below are the proposed club day."
       />
       <div className="mt-8 border border-[#d9d1c1] bg-[#f7f3ea] p-6">
         <p className="text-[18px] font-medium">

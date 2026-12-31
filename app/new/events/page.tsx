@@ -9,8 +9,8 @@ export default function EventsPage() {
     <main className="mx-auto max-w-3xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
         kicker="Spring 2027"
-        title="Events"
-        copy="Mixers, junior nights, and championships are the evenings that make a club feel like a club. Come for the matches. Stay for the people."
+        title="The season"
+        copy="April opens with a mixer. The junior kickoff follows. Friday Night Lights in May. Championships the second week of June."
       />
       <ul className="mt-10 space-y-px bg-[#d9d1c1]">
         {EVENTS.map((event) => (

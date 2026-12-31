@@ -5,10 +5,10 @@ import Link from "next/link";
 export const metadata: Metadata = { title: "Tennis" };
 
 const BLOCKS = [
-  { title: "Learn the game", copy: "Welcome to Tennis, 2.5 skills, and live-ball classes for adults coming back or starting fresh." },
-  { title: "Play more points", copy: "3.0 and 3.5 point play, doubles labs, serve work, and cardio mornings before the workday." },
-  { title: "Find a match", copy: "Men's ladder, women's morning social, Friday social, and Sunday club doubles." },
-  { title: "Train privately", copy: "One-hour private and semi-private lessons on the indoor courts, year-round." },
+  { title: "A first class", copy: "Welcome to Tennis on Monday night. 2.5 skills Tuesday morning. Live ball for anyone starting, or starting again." },
+  { title: "More points", copy: "3.0 and 3.5 point play, doubles labs, serve work, and cardio before the workday." },
+  { title: "A standing match", copy: "Men’s ladder, women’s morning social, Friday doubles, Sunday club night." },
+  { title: "An hour with a pro", copy: "Private and semi-private lessons on the indoor courts, year-round." },
 ];
 
 export default function TennisPage() {
@@ -19,13 +19,13 @@ export default function TennisPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#14211b] to-transparent" />
         <div className="relative mx-auto flex min-h-[42vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">Four indoor courts</p>
-          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">Adult tennis</h1>
+          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">The adult week</h1>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Spring tennis is for the player picking up a racquet again, the regular who wants a weekly clinic, and the
-          doubles pair looking for a Friday night. Every group has a level, a coach, and a reason to return.
+          Monday night is for a first class. Tuesday morning is 2.5 skills. Ladies doubles, the men’s ladder, Friday
+          until eight. A private hour sits beside the group week when you want the court to yourself.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {BLOCKS.map((block) => (

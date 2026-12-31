@@ -21,7 +21,7 @@ export const metadata: Metadata = {
     template: "%s · Ellington Racquet Club",
   },
   description:
-    "Ellington Racquet Club: the indoor tennis and pickleball club for Ellington and the towns around it.",
+    "Indoor tennis and pickleball on Lower Butcher Road, Ellington. Courts lit from half past six until ten.",
 };
 
 export default function ClubLayout({ children }: { children: React.ReactNode }) {
@@ -39,8 +39,7 @@ export default function ClubLayout({ children }: { children: React.ReactNode }) 
               <p className="font-[family-name:var(--font-erc-display)] text-[26px] text-white">{CLUB.name}</p>
             </div>
             <p className="mt-4 max-w-sm text-[14px] leading-relaxed text-[#c9bfb0]">
-              Indoor tennis and pickleball for Ellington and the towns around it. A place to play well, feel welcome, and
-              come back.
+              Indoor tennis and pickleball on Lower Butcher Road. Open from half past six until ten.
             </p>
           </div>
           <div>

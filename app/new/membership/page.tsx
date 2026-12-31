@@ -10,8 +10,8 @@ export default function MembershipPage() {
     <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
         kicker="Membership"
-        title="Membership that makes the club yours."
-        copy="Members book further ahead, play at member rates, and have a standing place in the week. Year-round club membership covers both sports, with no court fees from May through September. Winter plans cover the indoor season. Fees below follow the club’s current published rates and are subject to 10% tax."
+        title="A standing hour."
+        copy="Year-round membership is tennis and pickleball, fourteen days to book, and no court fees from May through September. Winter plans cover the indoor months. Rates below follow the club’s current published fees and are subject to 10% tax."
       />
       <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2 lg:grid-cols-3">
         {MEMBERSHIPS.map((plan) => (

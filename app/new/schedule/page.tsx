@@ -11,8 +11,8 @@ export default function SchedulePage() {
     <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
         kicker={CLUB.season}
-        title="Find your hour"
-        copy={`${CLUB.seasonDates}. Junior clinics after school, adult tennis morning and night, pickleball open play, and socials for the people you want to see again. Start at your level, then come back for the next one.`}
+        title="The spring week"
+        copy={`${CLUB.seasonDates}. The same hours, every week of the season. After school, before work, Friday night.`}
       />
       <div className="mt-10">
         <ScheduleBoard />

@@ -1,7 +1,7 @@
 export const CLUB = {
   name: "Ellington Racquet Club",
   short: "ERC",
-  tagline: "Indoor tennis and pickleball in Ellington, Connecticut",
+  tagline: "Indoor tennis and pickleball on Lower Butcher Road",
   address: "55 Lower Butcher Road",
   city: "Ellington, CT 06029",
   phone: "860-962-9641",
@@ -200,9 +200,9 @@ export const JUNIOR_PATH = [
 ] as const;
 
 export const EVENTS = [
-  { date: "Apr 10", title: "Spring Opening Mixer", detail: "Tennis, pickleball, and a first night of the season" },
-  { date: "Apr 24", title: "Junior Spring Kickoff", detail: "Pathway evaluations and a parent evening" },
+  { date: "Apr 10", title: "Spring Opening Mixer", detail: "The first night of the indoor season" },
+  { date: "Apr 24", title: "Junior Spring Kickoff", detail: "Pathway evaluations, then a parent evening" },
   { date: "May 15", title: "Friday Night Lights", detail: "Club doubles under the indoor lights" },
-  { date: "May 29", title: "Memorial Day Pickleball Classic", detail: "Round robin for every level" },
-  { date: "Jun 12", title: "Spring Club Championships", detail: "Tennis and pickleball draws" },
+  { date: "May 29", title: "Memorial Day Pickleball Classic", detail: "A round robin that runs all afternoon" },
+  { date: "Jun 12", title: "Spring Club Championships", detail: "Tennis and pickleball draws to close the season" },
 ] as const;

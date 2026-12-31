@@ -15,14 +15,14 @@ export default function JuniorsPage() {
         <div className="relative mx-auto flex min-h-[42vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">Spring 2027</p>
           <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">
-            Junior tennis and pickleball
+            After school
           </h1>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          A clear pathway from a first red ball to tournament weeks. Each stage is built so juniors can feel progress,
-          find friends, and want to come back after school and on Saturday mornings.
+          Red Ball takes the short court at 3:30. Orange, Green Dot, and Yellow follow as the evening goes on.
+          Saturday progressives, Sunday team practice, and junior pickleball on the courts beside them.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-5">
           {JUNIOR_PATH.map((step, i) => (

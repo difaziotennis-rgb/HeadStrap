@@ -12,8 +12,8 @@ export default function LessonsPage() {
         <div>
           <PageIntro
             kicker="Instruction"
-            title="Private lessons"
-            copy="One hour with a club pro, tennis or pickleball. Leave with a clearer next ball, then take it into a clinic or social the same week."
+            title="An hour on court"
+            copy="Tennis or pickleball. A serve, a third shot, a pattern that shows up again in Thursday’s clinic."
           />
           <div className="mt-8 grid gap-px bg-[#d9d1c1] sm:grid-cols-2">
             {[
