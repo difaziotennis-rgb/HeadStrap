@@ -10,9 +10,9 @@ const DAY_LABELS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
 
 const CLINIC_GROUPS = [
   { name: "Red Ball", names: ["Red Ball"] },
-  { name: "Orange Ball", names: ["Orange Ball", "Orange Ball Progressive"] },
-  { name: "Green Dot", names: ["Green Dot", "Green Dot Progressive"] },
-  { name: "Yellow Ball", names: ["Yellow Ball", "Youth Yellow Ball", "Yellow Ball Progressive"] },
+  { name: "Orange Ball", names: ["Orange Ball"] },
+  { name: "Green Dot", names: ["Green Dot"] },
+  { name: "Yellow Ball", names: ["Yellow Ball", "Youth Yellow Ball"] },
   { name: "High Performance", names: ["High Performance Juniors", "High Performance Match Play"] },
   { name: "Junior Pickleball", names: ["Junior Pickleball Pathway", "Junior Pickleball", "Junior Pickleball Games"] },
   { name: "Friday Junior Match Play", names: ["Friday Junior Match Play"] },
@@ -59,7 +59,7 @@ export default function JuniorsPage() {
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
           Red Ball takes the short court at 3:30. Orange, Green Dot, and Yellow follow as the evening goes on.
-          Saturday progressives, Sunday team practice, and junior pickleball on the courts beside them.
+          Saturday uses the same order from 10:30, one clinic after the next. Sunday is team practice.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-5">
           {JUNIOR_PATH.map((step, i) => (

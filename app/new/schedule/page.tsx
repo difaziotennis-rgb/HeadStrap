@@ -12,7 +12,7 @@ export default function SchedulePage() {
       <PageIntro
         kicker={CLUB.season}
         title="The spring week"
-        copy={`${CLUB.seasonDates}. The same hours, every week of the season. After school, before work, Friday night.`}
+        copy={`${CLUB.seasonDates}. Weekend mornings: cardio and a pickleball clinic at eight, adult clinic and pickleball open play at nine, beginner tennis at 10:30. Saturday juniors follow back to back.`}
       />
       <div className="mt-10">
         <ScheduleBoard />

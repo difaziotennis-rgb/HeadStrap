@@ -114,7 +114,7 @@ export default function ClubHomePage() {
                 <p className="text-[11px] uppercase tracking-[0.22em] text-[#d8c7a2]">Ages 5–18</p>
                 <h3 className="mt-2 font-[family-name:var(--font-erc-display)] text-[36px]">After school</h3>
                 <p className="mt-2 max-w-md text-[14px] text-white/80">
-                  A first red ball after school. Tournament week by high school. Saturday mornings on the same courts.
+                  A first red ball after school. Tournament week by high school. Saturday clinics from 10:30, back to back.
                 </p>
               </div>
             </Link>

@@ -17,15 +17,16 @@ export default function PickleballPage() {
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Open play at sunrise, and again at noon. A beginner clinic Monday night. League on Wednesday. A mixer Friday
-          after tennis. Juniors play after school on the same campus.
+          Open play at sunrise, and again at noon. Weekend mornings start with a clinic at eight, then open play at
+          nine. A beginner clinic Monday night. League on Wednesday. A mixer Friday after tennis. Juniors play after
+          school on the same campus.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {[
-            { title: "Open play", copy: "Sunrise, midday, and late sessions. $10, $12 non-member." },
-            { title: "Clinics", copy: "Beginner through 4.0: dinking, resets, live ball, and doubles strategy." },
+            { title: "Open play", copy: "Sunrise, midday, and late sessions. Weekend open play starts at nine. $10, $12 non-member." },
+            { title: "Clinics", copy: "Weekend clinic at eight. Beginner through 4.0: dinking, resets, live ball, and doubles strategy." },
             { title: "League night", copy: "Wednesday league for 3.0+ players, plus weekend round robins and a Memorial Day classic." },
-            { title: "Juniors and families", copy: "After-school pathway, Saturday junior pickleball, and a family hour on Saturdays." },
+            { title: "Juniors and families", copy: "After-school pathway, a Saturday family hour at 2:00, then junior pickleball at 3:30." },
           ].map((block) => (
             <div key={block.title} className="bg-[#f7f3ea] p-6">
               <h2 className="font-[family-name:var(--font-erc-display)] text-[28px]">{block.title}</h2>

@@ -5,8 +5,8 @@ import Link from "next/link";
 export const metadata: Metadata = { title: "Tennis" };
 
 const BLOCKS = [
-  { title: "A first class", copy: "Welcome to Tennis on Monday night. 2.5 skills Tuesday morning. Live ball for anyone starting, or starting again." },
-  { title: "More points", copy: "3.0 and 3.5 point play, doubles labs, serve work, and cardio before the workday." },
+  { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30. A first rally, a first serve, a first hour back on court." },
+  { title: "More points", copy: "Weekend adult clinic at 9:00, rally required. Cardio at 8:00 Saturday and Sunday, and before the workday." },
   { title: "A standing match", copy: "Men’s ladder, women’s morning social, Friday doubles, Sunday club night." },
   { title: "An hour with a pro", copy: "Private and semi-private lessons on the indoor courts, year-round." },
 ];
@@ -24,8 +24,9 @@ export default function TennisPage() {
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Monday night is for a first class. Tuesday morning is 2.5 skills. Ladies doubles, the men’s ladder, Friday
-          until eight. A private hour sits beside the group week when you want the court to yourself.
+          Monday night is for a first class. Tuesday morning is 2.5 skills. Saturday and Sunday open with cardio at
+          eight, then the adult clinic at nine. At 10:30, beginner tennis takes two courts. A private hour sits
+          beside the group week when you want the court to yourself.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {BLOCKS.map((block) => (
