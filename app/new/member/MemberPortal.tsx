@@ -74,7 +74,7 @@ export function MemberPortal() {
         </button>
         {message ? <p className="mt-3 text-[13px] text-[#4d5a52]">{message}</p> : null}
         <p className="mt-4 text-[12px] leading-relaxed text-[#6d7a70]">
-          The email on the membership opens the hours, the rate, and the record of play.
+          Sign in with the email on the membership.
         </p>
       </form>
     );
@@ -134,10 +134,7 @@ export function MemberPortal() {
         </section>
       </div>
 
-      <p className="mt-8 max-w-2xl text-[13px] leading-relaxed text-[#4d5a52]">
-        The membership, the hours ahead, and the hours already played.
-      </p>
-      <div className="mt-5 flex flex-wrap gap-3">
+      <div className="mt-8 flex flex-wrap gap-3">
         <Link
           href="/new/book"
           className="border border-[#14211b] bg-[#14211b] px-4 py-2 text-[12px] uppercase tracking-[0.14em] text-[#f4f0e6]"

@@ -10,7 +10,7 @@ export default function NowPage() {
       <PageIntro
         kicker="The building"
         title="Right now"
-        copy="Each court, as the day stands. A session in play, or the next hour spoken for."
+        copy="Each court, this hour. In play, or open to book."
       />
       <div className="mt-10">
         <LiveBoard />

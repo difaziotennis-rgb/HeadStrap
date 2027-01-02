@@ -67,12 +67,12 @@ export function PlayList() {
 
   return (
     <section id="play-list" className="mt-14 border-t border-[#d9d1c1] pt-12">
-      <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">Looking for play</p>
+      <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">Game arranging</p>
       <h2 className="mt-3 font-[family-name:var(--font-erc-display)] text-[34px] tracking-tight sm:text-[44px]">
-        A fourth, or a partner.
+        Looking for a game
       </h2>
       <p className="mt-4 max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-        Put your name down with an estimate of your level. When a court needs one more, the club will let you know.
+        Leave your name and level. When a court needs a partner or a fourth, the club will write.
       </p>
 
       <div className="mt-8 grid gap-8 lg:grid-cols-[0.9fr_1.1fr]">
@@ -150,7 +150,6 @@ export function PlayList() {
               </li>
             ))}
           </ul>
-          <p className="mt-3 text-[12px] text-[#6d7a70]">Emails stay with the desk. The list shows the name and the level.</p>
         </div>
       </div>
     </section>

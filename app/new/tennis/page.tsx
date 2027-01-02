@@ -6,10 +6,10 @@ import { PlayList } from "./PlayList";
 export const metadata: Metadata = { title: "Tennis" };
 
 const BLOCKS = [
-  { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30. A first rally, a first serve, a first clinic back on court." },
-  { title: "More points", copy: "Weekend adult clinic at 9:00, rallyability required. Cardio at 8:00 Saturday and Sunday, and before the workday." },
-  { title: "A standing match", copy: "Men’s ladder, women’s morning social, Friday doubles, Sunday club night." },
-  { title: "An hour with a pro", copy: "A private hour with one of the club professionals." },
+  { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30." },
+  { title: "Clinics", copy: "Cardio at eight. The adult clinic at nine, rallyability required. Skills sessions through the week." },
+  { title: "Match play", copy: "The men’s ladder, the women’s morning social, Friday doubles, and Sunday club night." },
+  { title: "Private lessons", copy: "An hour with one of the club professionals." },
 ];
 
 export default function TennisPage() {
@@ -20,14 +20,13 @@ export default function TennisPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#14211b] to-transparent" />
         <div className="relative mx-auto flex min-h-[42vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">Four indoor courts</p>
-          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">The adult week</h1>
+          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">Tennis</h1>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Monday night is for a first class. Tuesday morning is 2.5 skills. Saturday and Sunday open with cardio at
-          eight, then the adult clinic at nine. At 10:30, beginner tennis takes two courts. A private hour sits
-          beside the group week when you want the court to yourself.
+          Whether you are picking up a racquet for the first time, or you have played for years. Monday night is a first
+          class. The weekend opens with cardio at eight and the adult clinic at nine.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {BLOCKS.map((block) => (
@@ -42,7 +41,7 @@ export default function TennisPage() {
             href="/new/schedule"
             className="border border-[#14211b] bg-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6]"
           >
-            Tennis on the schedule
+            The schedule
           </Link>
           <Link href="/new/lessons" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
             Private lessons

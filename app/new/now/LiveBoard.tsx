@@ -86,14 +86,14 @@ export function LiveBoard({ compact = false }: { compact?: boolean }) {
                   </li>
                 ))
               ) : (
-                <li className="py-3 text-[14px] text-[#4d5a52]">The published day is finished. Courts stay open until ten.</li>
+                <li className="py-3 text-[14px] text-[#4d5a52]">No more sessions today. Courts stay open until ten.</li>
               )}
             </ul>
           </div>
           <div className="border border-[#d9d1c1] bg-[#ebe4d4] p-6">
             <p className="text-[11px] uppercase tracking-[0.18em] text-[#6d7a70]">An open court</p>
             <p className="mt-3 text-[14px] leading-relaxed text-[#4d5a52]">
-              A court in play is held for the session on it. An open court can be booked for the hour.
+              An open court can be booked. A court in play is held for the session.
             </p>
             <div className="mt-5 flex flex-wrap gap-3">
               <Link

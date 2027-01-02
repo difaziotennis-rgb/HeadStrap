@@ -14,7 +14,7 @@ export function IntroForm() {
       setMessage("Add your name and email so the desk can offer a time.");
       return;
     }
-    setMessage("The desk will write back with a time for the thirty minutes and the walk through the building.");
+    setMessage("The desk will write back with a time for the visit.");
   }
 
   return (

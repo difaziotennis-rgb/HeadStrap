@@ -9,9 +9,9 @@ export default function MembershipPage() {
   return (
     <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
-        kicker="Membership"
-        title="A standing hour."
-        copy="Membership is tennis and pickleball, with member court rates year-round and fourteen days to book. Rates below are subject to 10% tax."
+        kicker="Adult and Junior"
+        title="Membership"
+        copy="Tennis and pickleball, year-round. Member court rates, and fourteen days to book. Rates are subject to 10% tax."
       />
       <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
         {MEMBERSHIPS.map((plan) => (
@@ -44,9 +44,9 @@ export default function MembershipPage() {
         complimentary visits, then $10.
       </p>
       <p className="mt-3 text-[13px] text-[#4d5a52]">
-        Already a member?{" "}
+        Members may{" "}
         <Link href="/new/member" className="underline">
-          Sign in
+          sign in
         </Link>{" "}
         to see the membership and the hours already booked.
       </p>

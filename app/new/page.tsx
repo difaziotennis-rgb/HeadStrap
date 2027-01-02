@@ -28,14 +28,14 @@ export default function ClubHomePage() {
               The lights stay on.
             </h1>
             <p className="mt-6 max-w-md text-[16px] leading-relaxed text-[#4d5a52] sm:text-[18px]">
-              Tennis and pickleball on Lower Butcher Road. The building opens at half past seven and stays lit until ten.
+              Four tennis courts and four pickleball courts on Lower Butcher Road. Open daily, 7:30 AM to 10:00 PM.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
                 href="/new/schedule"
                 className="border border-[#14211b] bg-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6]"
               >
-                This week
+                The week
               </Link>
               <Link
                 href="/new/intro"
@@ -73,7 +73,7 @@ export default function ClubHomePage() {
         <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
           <LiveBoard compact />
           <Link href="/new/now" className="mt-6 inline-flex text-[13px] uppercase tracking-[0.16em] hover:underline">
-            The courts in full
+            Court by court
           </Link>
         </div>
       </section>
@@ -88,17 +88,17 @@ export default function ClubHomePage() {
             {
               time: "7:30 AM",
               title: "Before the drive",
-              body: "Early bird tennis on one side of the building. Sunrise pickleball on the other. Coffee after, then Hartford.",
+              body: "Early tennis on one side. Pickleball on the other. The day starts here.",
             },
             {
               time: "3:30 PM",
               title: "After school",
-              body: "Red Ball on the short court. Orange, Green Dot, and Yellow Ball take the evening from there.",
+              body: "Red Ball at 3:30. Orange, Green Dot, and Yellow Ball follow.",
             },
             {
               time: "6:00 PM",
               title: "Friday",
-              body: "Doubles until eight. A pickleball mixer after. The lounge fills in the hour between matches.",
+              body: "Doubles until eight. Pickleball after. The lounge is open between matches.",
             },
           ].map((item) => (
             <div key={item.title} className="bg-[#f4f0e6] p-6">
@@ -114,7 +114,7 @@ export default function ClubHomePage() {
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6 sm:py-20">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">{CLUB.seasonDates}</p>
           <h2 className="mt-2 font-[family-name:var(--font-erc-display)] text-[36px] tracking-tight sm:text-[48px]">
-            April through June.
+            Spring 2027
           </h2>
           <div className="mt-10 grid gap-4 lg:grid-cols-[1.3fr_0.7fr]">
             <Link href="/new/juniors" className="group relative min-h-[340px] overflow-hidden bg-[#14211b]">
@@ -124,7 +124,7 @@ export default function ClubHomePage() {
                 <p className="text-[11px] uppercase tracking-[0.22em] text-[#d8c7a2]">Ages 5–18</p>
                 <h3 className="mt-2 font-[family-name:var(--font-erc-display)] text-[36px]">After school</h3>
                 <p className="mt-2 max-w-md text-[14px] text-white/80">
-                  A first red ball after school. Tournament week by high school. Saturday clinics from 10:30, back to back.
+                  From the first rally to match play. Weekday clinics after school. Saturday from 10:30.
                 </p>
               </div>
             </Link>
@@ -133,8 +133,8 @@ export default function ClubHomePage() {
                 <Image src="/erc/viewing.jpg" alt="" fill className="object-cover opacity-80 transition duration-500 group-hover:scale-[1.03]" />
                 <div className="absolute inset-0 bg-[#14211b]/45" />
                 <div className="absolute inset-x-0 bottom-0 p-5 text-white">
-                  <h3 className="font-[family-name:var(--font-erc-display)] text-[28px]">The adult week</h3>
-                  <p className="mt-1 text-[13px] text-white/80">Monday night for a first class. Friday doubles until eight.</p>
+                  <h3 className="font-[family-name:var(--font-erc-display)] text-[28px]">Tennis</h3>
+                  <p className="mt-1 text-[13px] text-white/80">A first class on Monday. Doubles on Friday.</p>
                 </div>
               </Link>
               <Link href="/new/pickleball" className="group relative min-h-[162px] overflow-hidden bg-[#14211b]">
@@ -154,11 +154,10 @@ export default function ClubHomePage() {
         <div>
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">Ellington</p>
           <h2 className="mt-3 font-[family-name:var(--font-erc-display)] text-[36px] leading-[1.02] tracking-tight sm:text-[48px]">
-            Crystal Lake in summer. Shenipsit in the fall. Lower Butcher Road when the weather turns.
+            Twenty minutes from Hartford.
           </h2>
           <p className="mt-5 text-[16px] leading-relaxed text-[#4d5a52]">
-            Windows from the lobby onto the tennis courts. Matches on the lounge screens. Demo racquets on the wall.
-            Twenty minutes from Hartford. Close enough for a Thursday after dinner.
+            The lobby looks onto the tennis courts. The gallery screens show the play. A racquet or paddle can be borrowed at the desk.
           </p>
         </div>
         <div className="relative aspect-[4/3] overflow-hidden">
@@ -187,7 +186,7 @@ export default function ClubHomePage() {
               ))}
             </ul>
             <Link href="/new/schedule" className="mt-6 inline-flex text-[13px] uppercase tracking-[0.16em] hover:underline">
-              Full spring schedule
+              Full schedule
             </Link>
           </div>
           <div className="relative min-h-[320px] overflow-hidden">
@@ -213,7 +212,7 @@ export default function ClubHomePage() {
       <section className="border-t border-[#d9d1c1] px-4 py-16 text-center sm:px-6 sm:py-20">
         <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">55 Lower Butcher Road</p>
         <h2 className="mx-auto mt-3 max-w-2xl font-[family-name:var(--font-erc-display)] text-[36px] tracking-tight sm:text-[48px]">
-          The door is on Lower Butcher Road.
+          See you on court.
         </h2>
         <p className="mx-auto mt-4 max-w-xl text-[16px] leading-relaxed text-[#4d5a52]">
           {CLUB.phone} · {CLUB.hours}

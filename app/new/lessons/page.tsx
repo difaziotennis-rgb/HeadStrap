@@ -10,11 +10,11 @@ export default function LessonsPage() {
     <main className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
       <PageIntro
         kicker="Instruction"
-        title="An hour on court"
-        copy="A private hour with one of the club professionals."
+        title="Private lessons"
+        copy="An hour with Derek, Nick, or one of the club professionals."
       />
       <p className="mt-4 max-w-2xl text-[14px] text-[#4d5a52]">
-        A first visit is thirty minutes on court, then a walk through the building.{" "}
+        A first visit is thirty minutes on court, then a tour of the club.{" "}
         <Link href="/new/intro" className="underline">
           Ask for a time
         </Link>

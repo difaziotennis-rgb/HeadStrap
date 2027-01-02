@@ -11,8 +11,8 @@ export default function EventsPage() {
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-16">
         <PageIntro
           kicker="The club year"
-          title="The club calendar"
-          copy="April opens with a mixer. Championship week closes the spring. December brings the Holiday Tournament."
+          title="Events"
+          copy="A mixer in April. Championships in June. The Holiday Tournament in December."
         />
       </section>
 
@@ -24,8 +24,7 @@ export default function EventsPage() {
               Club Championships
             </h2>
             <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-[#d5cbb8]">
-              The week the draws go up in the lobby. Men’s singles, women’s singles, doubles, and the junior club
-              championship. Finals the second weekend of June.
+              Men’s singles, women’s singles, doubles, and the junior championship. Draws go up in the lobby.
             </p>
             <ul className="mt-8 divide-y divide-white/10 border-y border-white/10">
               {CHAMPIONSHIP_DRAWS.map((draw) => (
@@ -53,8 +52,7 @@ export default function EventsPage() {
               Holiday Tournament
             </h2>
             <p className="mt-5 max-w-xl text-[16px] leading-relaxed text-white/80">
-              One holiday night. Round-robin doubles on the tennis courts and the pickleball courts. Anyone can play.
-              Bring a partner, or we will find you one. The lounge holds the hour after the last match.
+              Round-robin doubles on tennis and pickleball. Anyone may play. Bring a partner, or the club will find one.
             </p>
             <p className="mt-4 text-[14px] text-[#d8c7a2]">{HOLIDAY_TOURNAMENT.time}</p>
             <p className="mt-3 text-[15px]">

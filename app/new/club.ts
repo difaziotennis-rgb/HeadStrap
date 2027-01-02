@@ -174,11 +174,11 @@ export const SPRING_SCHEDULE: Session[] = SPRING_SESSIONS.map((session) => ({
 }));
 
 export const JUNIOR_PATH = [
-  { name: "Red Ball", ages: "5–7", copy: "Foam balls, smaller courts, and the first habits: ready position, rally, and fun." },
-  { name: "Orange Ball", ages: "8–10", copy: "Fuller swings, scoring, and the move from games to real points." },
-  { name: "Green Dot", ages: "9–12", copy: "Match play on a full court with a slower ball and clearer patterns." },
-  { name: "Yellow Ball", ages: "11–14", copy: "Regulation tennis, serve patterns, and the jump into local match play." },
-  { name: "High Performance", ages: "12–18", copy: "Tournament training for juniors who want more volume, video, and a competitive week." },
+  { name: "Red Ball", ages: "5–7", copy: "A smaller court, a foam ball, and the first rally." },
+  { name: "Orange Ball", ages: "8–10", copy: "Longer rallies, scoring, and the first real points." },
+  { name: "Green Dot", ages: "9–12", copy: "Match play on a full court, with a slower ball." },
+  { name: "Yellow Ball", ages: "11–14", copy: "A regulation ball, serve patterns, and local match play." },
+  { name: "High Performance", ages: "12–18", copy: "Tournament training, with more volume and a competitive week." },
 ] as const;
 
 export const EVENTS = [
@@ -191,9 +191,9 @@ export const EVENTS = [
 ] as const;
 
 export const CHAMPIONSHIP_DRAWS = [
-  { name: "Men’s singles", detail: "The men’s draw, from first round through the final." },
-  { name: "Women’s singles", detail: "The women’s draw, played across championship week." },
-  { name: "Doubles", detail: "One doubles draw. Partners enter together." },
+  { name: "Men’s singles", detail: "From the first round through the final." },
+  { name: "Women’s singles", detail: "Played across championship week." },
+  { name: "Doubles", detail: "Partners enter together." },
   { name: "Junior club championship", detail: "Junior singles, drawn by age." },
 ] as const;
 
@@ -214,10 +214,10 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
   "Early Bird Cardio Tennis": {
     copy: "An hour of movement before the drive. The ball stays in play, and the court stays busy.",
     who: "Adults at 3.0 and above.",
-    expect: "Footwork, live feeds, and a sweat before the workday.",
+    expect: "Footwork, live feeds, and a full hour of movement.",
   },
   "Cardio Tennis": {
-    copy: "A one-hour start to the weekend. Fast feeds, short points, and a court that keeps moving.",
+    copy: "A one-hour start to the weekend. Fast feeds and short points.",
     who: "Adults at 3.0 and above.",
     expect: "Cardio first. Rally second. Done by nine.",
   },
@@ -232,9 +232,9 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "Clear instruction, slower balls, and time to find the court.",
   },
   "Welcome to Tennis": {
-    copy: "Monday night for a first class. The grips, the ready position, and a rally that stays kind.",
-    who: "Adults new to the game, or returning after a long time away.",
-    expect: "A quiet hour on one court, with the basics in order.",
+    copy: "Monday night for a first class. The grips, the ready position, and a first rally.",
+    who: "Adults new to the game, or returning after time away.",
+    expect: "The basics, on one court.",
   },
   "Adult 2.5 Skills": {
     copy: "Tuesday morning for players building a rally. Contact, direction, and a few more balls in.",
@@ -244,7 +244,7 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
   "Adult 2.5 Live Ball": {
     copy: "Live feeds and simple patterns for players who can keep a ball in play.",
     who: "Adults around 2.5.",
-    expect: "More rally, less lecture.",
+    expect: "Live feeds and short points.",
   },
   "Adult 3.0 Point Play": {
     copy: "Points with a purpose. Serve, return, and the first ball after.",
@@ -259,7 +259,7 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
   "Adult 3.5 Doubles Training": {
     copy: "Doubles patterns at a quicker pace. Serve, return, and the net.",
     who: "Adults around 3.5.",
-    expect: "Partner work, not singles grinding.",
+    expect: "Partner patterns, then live doubles.",
   },
   "Doubles Training 3.0": {
     copy: "Friday morning doubles. Positioning, the first volley, and a calmer middle.",
@@ -287,7 +287,7 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "Rotating partners and two hours of play.",
   },
   "Men's Singles Ladder": {
-    copy: "Wednesday night singles. A ladder that keeps the week honest.",
+    copy: "Wednesday night singles. Challenge matches and a place on the ladder.",
     who: "Men at 3.0 and above.",
     expect: "Challenge matches and a clear place on the board.",
   },
@@ -307,9 +307,9 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "A full club night of doubles.",
   },
   "Friday Evening Social": {
-    copy: "Friday tennis until eight. The week closes on a social court.",
+    copy: "Friday tennis until eight. Social doubles to close the week.",
     who: "Adults at any level who can play doubles.",
-    expect: "Partners rotate. The lights stay on.",
+    expect: "Partners rotate through the evening.",
   },
   "Sunday Afternoon Social": {
     copy: "Sunday tennis in the afternoon. Four courts, open to the club.",
@@ -359,10 +359,10 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
   "Friday Junior Match Play": {
     copy: "Friday points for Green Dot and Yellow players.",
     who: "Juniors ready to play matches.",
-    expect: "Supervised match play, not a drill block.",
+    expect: "Supervised match play.",
   },
   "Junior Team Practice": {
-    copy: "Sunday team practice after the adult morning.",
+    copy: "Sunday team practice at 10:30.",
     who: "Yellow Ball and High Performance juniors.",
     expect: "Team patterns, then live points.",
   },
@@ -429,7 +429,7 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
   "Pickleball Sunrise Open Play": {
     copy: "Open courts at 7:30. Arrive, rotate, and play.",
     who: "Players at any level.",
-    expect: "Open play, not a clinic.",
+    expect: "Open play, with rotating partners.",
   },
   "Midday Pickleball Open": {
     copy: "A midday open session. An hour and a half on the pickleball courts.",
@@ -452,19 +452,19 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "Open courts at the end of the night.",
   },
   "Saturday Pickleball Open": {
-    copy: "Open play at nine, while the adult tennis clinic is on.",
+    copy: "Saturday open play at nine.",
     who: "Players at any level.",
     expect: "Open courts until 10:30.",
   },
   "Sunday Pickleball Open": {
-    copy: "Sunday open play at nine, after the morning clinic.",
+    copy: "Sunday open play at nine.",
     who: "Players at any level.",
     expect: "Open courts until 10:30.",
   },
   "Family Pickleball Hour": {
     copy: "Saturday for families. Shared courts, easy games, and room for every age.",
     who: "All ages.",
-    expect: "A family hour, not a clinic.",
+    expect: "Shared courts and easy games.",
   },
   "Saturday Night Pickleball": {
     copy: "Saturday night on the pickleball courts.",
