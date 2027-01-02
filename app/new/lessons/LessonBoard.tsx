@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 import Image from "next/image";
-import { LESSON_PROS, NICK_HOURS, type LessonPro } from "./pros";
+import { LESSON_PROS, NICK_HOURS, type LessonPro, type LessonSport } from "./pros";
 
 function initials(name: string) {
   return name
@@ -14,6 +14,7 @@ function initials(name: string) {
 }
 
 export function LessonBoard() {
+  const [sport, setSport] = useState<LessonSport>("tennis");
   const [openId, setOpenId] = useState<LessonPro["id"] | null>(null);
   const [day, setDay] = useState<(typeof NICK_HOURS)[number]["day"]>("Monday");
   const [slot, setSlot] = useState<string | null>(null);
@@ -23,6 +24,14 @@ export function LessonBoard() {
   const [message, setMessage] = useState<string | null>(null);
 
   const daySlots = useMemo(() => NICK_HOURS.find((entry) => entry.day === day)?.slots ?? [], [day]);
+  const pros = useMemo(() => LESSON_PROS.filter((pro) => pro.sports.includes(sport)), [sport]);
+
+  function chooseSport(next: LessonSport) {
+    setSport(next);
+    setOpenId(null);
+    setSlot(null);
+    setMessage(null);
+  }
 
   function choosePro(id: LessonPro["id"]) {
     setOpenId((current) => (current === id ? null : id));
@@ -67,8 +76,23 @@ export function LessonBoard() {
   }
 
   return (
-    <div className="mt-10 grid gap-px bg-[#d9d1c1]">
-      {LESSON_PROS.map((pro) => {
+    <div className="mt-10">
+      <div className="flex gap-2">
+        {(["tennis", "pickleball"] as const).map((value) => (
+          <button
+            key={value}
+            type="button"
+            onClick={() => chooseSport(value)}
+            className={`border px-4 py-2 text-[12px] uppercase tracking-[0.14em] ${
+              sport === value ? "border-[#14211b] bg-[#14211b] text-[#f4f0e6]" : "border-[#d9d1c1] text-[#4d5a52]"
+            }`}
+          >
+            {value === "tennis" ? "Tennis" : "Pickleball"}
+          </button>
+        ))}
+      </div>
+      <div className="mt-6 grid gap-px bg-[#d9d1c1]">
+      {pros.map((pro) => {
         const open = openId === pro.id;
         return (
           <article key={pro.id} className="bg-[#f7f3ea]">
@@ -254,6 +278,7 @@ export function LessonBoard() {
           </article>
         );
       })}
+      </div>
     </div>
   );
 }

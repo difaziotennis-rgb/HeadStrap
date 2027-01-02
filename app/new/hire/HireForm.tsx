@@ -23,7 +23,7 @@ export function HireForm() {
   return (
     <form onSubmit={submit} className="border border-[#d9d1c1] bg-[#f7f3ea] p-6">
       <fieldset>
-        <legend className="text-[12px] uppercase tracking-[0.14em] text-[#6d7a70]">The room</legend>
+        <legend className="text-[12px] uppercase tracking-[0.14em] text-[#6d7a70]">Courts</legend>
         <div className="mt-2 flex flex-wrap gap-2">
           {OPTIONS.map((value) => (
             <button

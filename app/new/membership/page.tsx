@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { MEMBERSHIPS } from "../club";
+import { COURT_RATES, MEMBERSHIPS } from "../club";
 import { PageIntro } from "../PageIntro";
 
 export const metadata: Metadata = { title: "Membership" };
@@ -39,10 +39,16 @@ export default function MembershipPage() {
           </div>
         ))}
       </div>
-      <p className="mt-8 text-[13px] text-[#4d5a52]">
-        $25 prime / $18 non-prime. Non-member $45 per court, per hour, booked one day ahead. Guests of members: two
-        complimentary visits, then $10.
-      </p>
+      <div className="mt-8 space-y-2 text-[13px] leading-relaxed text-[#4d5a52]">
+        <p>
+          Tennis, per court, per hour: {COURT_RATES.tennis.member}. Non-member {COURT_RATES.tennis.guest}.
+        </p>
+        <p>
+          Pickleball, per court, per hour: {COURT_RATES.pickleball.member}. Non-member {COURT_RATES.pickleball.guest}.
+        </p>
+        <p>One rate, all day.</p>
+        <p>Non-members book one day ahead. Guests of members: two complimentary visits, then $10.</p>
+      </div>
       <p className="mt-3 text-[13px] text-[#4d5a52]">
         Members may{" "}
         <Link href="/new/member" className="underline">

@@ -1,14 +1,15 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { COURT_RATES } from "../club";
 import { PlayList } from "./PlayList";
 
 export const metadata: Metadata = { title: "Tennis" };
 
 const BLOCKS = [
   { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30." },
-  { title: "Clinics", copy: "Cardio at eight. The adult clinic at nine, rallyability required. Skills sessions through the week." },
-  { title: "Match play", copy: "The men’s ladder, the women’s morning social, Friday doubles, and Sunday club night." },
+  { title: "Clinics", copy: "Weekday clinics at nine and 10:30, including ladies clinics. The weekend adult clinic is at nine, rallyability required." },
+  { title: "Match play", copy: "The men’s ladder, ladies doubles on Tuesday, the women’s social, Friday doubles, and Sunday club night." },
   { title: "Private lessons", copy: "An hour with one of the club professionals." },
 ];
 
@@ -25,8 +26,7 @@ export default function TennisPage() {
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Whether you are picking up a racquet for the first time, or you have played for years. Monday night is a first
-          class. The weekend opens with cardio at eight and the adult clinic at nine.
+          Monday night is a first class. The weekend opens with cardio at eight and the adult clinic at nine.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {BLOCKS.map((block) => (
@@ -35,6 +35,12 @@ export default function TennisPage() {
               <p className="mt-3 text-[14px] leading-relaxed text-[#4d5a52]">{block.copy}</p>
             </div>
           ))}
+        </div>
+        <div className="mt-10 border border-[#d9d1c1] bg-[#ebe4d4] p-6">
+          <h2 className="font-[family-name:var(--font-erc-display)] text-[28px]">Court rates</h2>
+          <p className="mt-3 text-[14px] leading-relaxed text-[#4d5a52]">
+            {COURT_RATES.tennis.member} per court, per hour. Non-member {COURT_RATES.tennis.guest}. One rate, all day.
+          </p>
         </div>
         <div className="mt-10 flex flex-wrap gap-3">
           <Link

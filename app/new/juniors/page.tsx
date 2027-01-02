@@ -57,11 +57,7 @@ export default function JuniorsPage() {
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
-        <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          From the first rally to match play.
-        </p>
-
-        <section className="mt-12 border-y border-[#d9d1c1] py-10">
+        <section className="border-y border-[#d9d1c1] py-10">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">Philosophy</p>
           <h2 className="mt-3 max-w-3xl font-[family-name:var(--font-erc-display)] text-[32px] tracking-tight sm:text-[40px]">
             How we develop juniors
@@ -72,13 +68,12 @@ export default function JuniorsPage() {
               regulation game. Yellow Ball and High Performance follow when the player is ready for that work.
             </p>
             <p>
-              Each stage is the game, played at that age and level. A player moves on when the rally, the movement, and
-              the match are ready.
+              Each stage is the game, played at that age and level. A junior moves on when the rally and the movement
+              are ready.
             </p>
             <p>
-              The pathway is open to every age, every level, and every ability. A first class and a tournament week are
-              both part of it. What we ask of each junior is attention, effort, and respect for the player across the
-              net, in a win and in a loss.
+              The pathway is open to every age, every level, and every ability. The emphasis is on learning the
+              fundamentals, setting achievable goals, and making friends in a fun social atmosphere.
             </p>
           </div>
           <div className="mt-8 grid gap-px bg-[#d9d1c1] md:grid-cols-3">
@@ -105,11 +100,10 @@ export default function JuniorsPage() {
         </section>
 
         <section className="mt-12">
-          <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">The tradition</p>
-          <h2 className="mt-3 font-[family-name:var(--font-erc-display)] text-[32px] tracking-tight">The junior week</h2>
+          <h2 className="font-[family-name:var(--font-erc-display)] text-[32px] tracking-tight">The junior week</h2>
           <p className="mt-4 max-w-3xl text-[16px] leading-relaxed text-[#4d5a52]">
-            After school, play begins at 3:30. Saturday keeps the same order from 10:30. Friday is for match play. In
-            June, the junior club championship closes the spring.
+            After school, play begins at 3:30. Saturday keeps the same order from 10:30. Friday is match play for
+            juniors who are ready. Through the summer, the club holds a junior championship.
           </p>
         </section>
 

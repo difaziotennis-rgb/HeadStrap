@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageIntro } from "../PageIntro";
 import { IntroForm } from "./IntroForm";
 
@@ -34,12 +33,6 @@ export default function IntroPage() {
               <p className="mt-2 text-[15px] leading-relaxed text-[#4d5a52]">{item.copy}</p>
             </div>
           ))}
-          <p className="text-[14px] text-[#4d5a52]">
-            Borrowing a racquet or paddle is $5.{" "}
-            <Link href="/new/visit" className="underline">
-              The desk
-            </Link>
-          </p>
         </div>
         <IntroForm />
       </div>

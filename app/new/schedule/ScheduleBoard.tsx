@@ -65,13 +65,13 @@ export function ScheduleBoard() {
         ))}
       </div>
 
-      <div className="mt-4 flex flex-wrap gap-2">
+      <div className="mt-4 flex gap-2 overflow-x-auto pb-1">
         {(["tennis", "pickleball"] as const).map((value) => (
           <button
             key={value}
             type="button"
             onClick={() => chooseSport(value)}
-            className={`border px-3 py-1.5 text-[12px] uppercase tracking-[0.12em] ${
+            className={`shrink-0 border px-3 py-1.5 text-[12px] uppercase tracking-[0.12em] ${
               sport === value ? "border-[#1b3a5f] bg-[#1b3a5f] text-white" : "border-[#d9d1c1] text-[#4d5a52]"
             }`}
           >
@@ -83,7 +83,7 @@ export function ScheduleBoard() {
             key={value}
             type="button"
             onClick={() => chooseAudience(value)}
-            className={`border px-3 py-1.5 text-[12px] uppercase tracking-[0.12em] ${
+            className={`shrink-0 border px-3 py-1.5 text-[12px] uppercase tracking-[0.12em] ${
               audience === value ? "border-[#14211b] bg-[#14211b] text-[#f4f0e6]" : "border-[#d9d1c1] text-[#4d5a52]"
             }`}
           >

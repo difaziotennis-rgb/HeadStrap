@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { COURT_RATES } from "../club";
 import { PageIntro } from "../PageIntro";
 import { BookBoard } from "./BookBoard";
 
@@ -10,7 +11,7 @@ export default function BookPage() {
       <PageIntro
         kicker="Courts"
         title="Book a court"
-        copy="Tennis or pickleball. $25 prime and $18 non-prime. Non-member $45."
+        copy={`Tennis ${COURT_RATES.tennis.member}, ${COURT_RATES.tennis.guest} non-member. Pickleball ${COURT_RATES.pickleball.member}, ${COURT_RATES.pickleball.guest} non-member. One rate, all day.`}
       />
       <div className="mt-8">
         <BookBoard />

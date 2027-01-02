@@ -22,7 +22,7 @@ export default function FacilitiesPage() {
         <div className="absolute inset-0 bg-gradient-to-t from-[#14211b] to-transparent" />
         <div className="relative mx-auto flex min-h-[40vh] max-w-6xl flex-col justify-end px-4 pb-12 sm:px-6">
           <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">{CLUB.size}</p>
-          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">The club</h1>
+          <h1 className="mt-2 font-[family-name:var(--font-erc-display)] text-[44px] text-white sm:text-[64px]">Facilities</h1>
         </div>
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

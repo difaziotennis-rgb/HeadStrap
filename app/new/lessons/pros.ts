@@ -1,9 +1,12 @@
+export type LessonSport = "tennis" | "pickleball";
+
 export type LessonPro = {
   id: string;
   name: string;
   title: string;
   image?: string;
   imageAlt: string;
+  sports: LessonSport[];
   memberRate?: string;
   guestRate?: string;
   mode: "request" | "book" | "inquire";
@@ -18,6 +21,7 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Owner, Director of Junior Tennis",
     image: "/derek-bio.png",
     imageAlt: "Derek DiFazio",
+    sports: ["tennis", "pickleball"],
     memberRate: "$165",
     guestRate: "$175",
     mode: "request",
@@ -31,8 +35,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Director of Adult Tennis",
     image: "/erc/nick-schlapak.jpg",
     imageAlt: "Nick Schlapak",
-    memberRate: "$100",
-    guestRate: "$110",
+    sports: ["tennis", "pickleball"],
+    memberRate: "$120",
+    guestRate: "$130",
     mode: "book",
     bio: "Lettered four years at Manhattanville College, and captained the team.",
     longBio:
@@ -44,6 +49,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Tennis Professional",
     image: "/erc/pros/scott-barker.jpg",
     imageAlt: "Scott Barker",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Fifteen years of teaching, from a first junior clinic to adult play.",
     longBio:
@@ -55,6 +63,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Tennis Professional",
     image: "/erc/pros/ryan-distler.jpg",
     imageAlt: "Ryan Distler",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "University of Hartford tennis. Sunday clinics and private lessons.",
     longBio:
@@ -66,6 +77,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Tennis Professional",
     image: "/erc/pros/karthik-murali.jpg",
     imageAlt: "Karthik Murali",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "South Windsor High School and the University of Texas at Dallas.",
     longBio:
@@ -77,6 +91,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Tennis Professional",
     image: "/erc/pros/lexi-kubas.jpg",
     imageAlt: "Lexi Kubas",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Ellington captain. CIAC Open finalist. Division I at Indiana University.",
     longBio:
@@ -87,6 +104,9 @@ export const LESSON_PROS: LessonPro[] = [
     name: "Wayne Harrell",
     title: "Tennis Professional",
     imageAlt: "Wayne Harrell",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "High-performance junior coach. Former general manager at Grande Meadows.",
     longBio:
@@ -98,6 +118,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Tennis Professional",
     image: "/erc/pros/alanna-grady.jpg",
     imageAlt: "Alanna Grady",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Belchertown girls coach. Springfield College tennis. Former USTA NJTL director.",
     longBio:
@@ -108,6 +131,9 @@ export const LESSON_PROS: LessonPro[] = [
     name: "Rahul Bala",
     title: "Tennis Professional",
     imageAlt: "Rahul Bala",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Springfield College tennis. Adult and junior clinics.",
     longBio:
@@ -118,6 +144,9 @@ export const LESSON_PROS: LessonPro[] = [
     name: "Justin Frey",
     title: "Tennis Professional",
     imageAlt: "Justin Frey",
+    sports: ["tennis"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Clinics and private lessons, for juniors and adults.",
     longBio:
@@ -128,6 +157,9 @@ export const LESSON_PROS: LessonPro[] = [
     name: "Heather Kim",
     title: "Pickleball Professional",
     imageAlt: "Heather Kim",
+    sports: ["pickleball"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Top-12 junior in the country. President of UConn Pickleball.",
     longBio:
@@ -139,6 +171,9 @@ export const LESSON_PROS: LessonPro[] = [
     title: "Pickleball Instructors",
     image: "/erc/pickleball.jpg",
     imageAlt: "Indoor pickleball courts at Ellington Racquet Club",
+    sports: ["pickleball"],
+    memberRate: "$90",
+    guestRate: "$100",
     mode: "inquire",
     bio: "Club players who lead pickleball clinics at Ellington.",
     longBio:

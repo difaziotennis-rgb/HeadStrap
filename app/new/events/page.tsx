@@ -12,14 +12,14 @@ export default function EventsPage() {
         <PageIntro
           kicker="The club year"
           title="Events"
-          copy="A mixer in April. Championships in June. The Holiday Tournament in December."
+          copy="A mixer in April. Championships through the summer. The Holiday Tournament in December."
         />
       </section>
 
       <section className="border-y border-[#d9d1c1] bg-[#14211b] text-[#f4f0e6]">
         <div className="mx-auto grid max-w-6xl gap-10 px-4 py-14 sm:px-6 lg:grid-cols-[1.05fr_0.95fr] lg:items-center">
           <div>
-            <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">June 8–13</p>
+            <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">Throughout the summer</p>
             <h2 className="mt-3 font-[family-name:var(--font-erc-display)] text-[40px] leading-[1.05] tracking-tight sm:text-[56px]">
               Club Championships
             </h2>
@@ -36,7 +36,7 @@ export default function EventsPage() {
             </ul>
           </div>
           <div className="relative min-h-[320px] overflow-hidden">
-            <Image src="/erc/tennis-wide.jpg" alt="Indoor courts during championship week" fill className="object-cover" />
+            <Image src="/erc/tennis-wide.jpg" alt="Indoor courts during the summer championships" fill className="object-cover" />
           </div>
         </div>
       </section>

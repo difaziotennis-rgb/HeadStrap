@@ -21,7 +21,7 @@ export function Nav() {
           <Link href="/new" className="flex min-w-0 items-center gap-3 text-[#14211b]" onClick={() => setOpen(false)}>
             <Mark className="h-11 w-11 shrink-0" />
             <span className="min-w-0">
-              <span className="block text-[10px] uppercase tracking-[0.18em] text-[#6d7a70]">Great Marsh · Ellington</span>
+              <span className="block text-[10px] uppercase tracking-[0.18em] text-[#6d7a70]">Ellington</span>
               <span className="block font-[family-name:var(--font-erc-display)] text-[18px] leading-[1.2] sm:text-[20px]">
                 {CLUB.name}
               </span>

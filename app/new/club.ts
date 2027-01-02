@@ -38,6 +38,17 @@ export const NAV = [
   { href: "/new/book", label: "Book" },
 ] as const;
 
+export const COURT_RATES = {
+  tennis: {
+    member: "$45",
+    guest: "$55",
+  },
+  pickleball: {
+    member: "$25",
+    guest: "$35",
+  },
+} as const;
+
 export const MEMBERSHIPS = [
   {
     id: "adult",
@@ -47,7 +58,8 @@ export const MEMBERSHIPS = [
     period: "per year",
     featured: true,
     points: [
-      "Member rates $25 prime / $18 non-prime",
+      "Tennis $45",
+      "Pickleball $25",
       "Book 14 days ahead",
       "Permanent court time eligible",
     ],
@@ -59,7 +71,12 @@ export const MEMBERSHIPS = [
     price: "$249",
     period: "ages 3–18",
     featured: false,
-    points: ["Member court rates", "Junior pathway priority", "Book 14 days ahead"],
+    points: [
+      "Tennis $45",
+      "Pickleball $25",
+      "Junior pathway priority",
+      "Book 14 days ahead",
+    ],
   },
 ] as const;
 
@@ -86,10 +103,11 @@ function memberRate(nonMemberPrice: string) {
 
 export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
 
-const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
+const SPRING_SESSIONS: (Omit<Session, "memberPrice"> & { memberPrice?: string })[] = [
   { day: 1, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
   { day: 1, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
-  { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Ladies Doubles Lab", sport: "tennis", audience: "adult", level: "3.0+", price: "$36", courts: "T1–T2" },
+  { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "2.5–3.0", memberPrice: "$50", price: "$60", courts: "T1–T2" },
+  { day: 1, start: "10:30 AM", end: "12:00 PM", name: "Adult 3.0 Clinic", sport: "tennis", audience: "adult", level: "3.0", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Pickleball 3.0 Drill", sport: "pickleball", audience: "adult", level: "3.0", price: "$20", courts: "P1–P2" },
   { day: 1, start: "12:00 PM", end: "1:30 PM", name: "Midday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 1, start: "3:30 PM", end: "4:30 PM", name: "Red Ball", sport: "tennis", audience: "junior", level: "Ages 5–7", price: "$32", courts: "T3" },
@@ -100,18 +118,21 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 1, start: "8:00 PM", end: "10:00 PM", name: "Monday Night Tennis Social", sport: "tennis", audience: "adult", level: "All levels", price: "$20", courts: "T2–T4" },
 
   { day: 2, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
-  { day: 2, start: "8:30 AM", end: "10:00 AM", name: "Adult 2.5 Skills", sport: "tennis", audience: "adult", level: "2.5", price: "$34", courts: "T1–T2" },
+  { day: 2, start: "9:00 AM", end: "10:30 AM", name: "Adult 2.5 Skills", sport: "tennis", audience: "adult", level: "2.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 2, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Live Ball", sport: "pickleball", audience: "adult", level: "3.0–3.5", price: "$20", courts: "P1–P2" },
-  { day: 2, start: "12:00 PM", end: "1:30 PM", name: "Lunch Doubles", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T3–T4" },
+  { day: 2, start: "10:30 AM", end: "12:00 PM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "3.0", memberPrice: "$50", price: "$60", courts: "T1–T2" },
+  { day: 2, start: "12:00 PM", end: "1:30 PM", name: "Ladies Doubles", sport: "tennis", audience: "adult", level: "3.0+", price: "$20", courts: "T1–T2" },
   { day: 2, start: "3:30 PM", end: "5:00 PM", name: "Yellow Ball", sport: "tennis", audience: "junior", level: "Ages 11–14", price: "$40", courts: "T3–T4" },
   { day: 2, start: "4:00 PM", end: "5:30 PM", name: "Junior Pickleball Pathway", sport: "pickleball", audience: "junior", level: "Ages 9–14", price: "$20", courts: "P3–P4" },
   { day: 2, start: "5:00 PM", end: "6:30 PM", name: "High Performance Juniors", sport: "tennis", audience: "junior", level: "Tournament", price: "$48", courts: "T1–T2" },
+  { day: 2, start: "6:30 PM", end: "8:00 PM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "3.0+", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 2, start: "6:30 PM", end: "7:30 PM", name: "Adult 3.0 Point Play", sport: "tennis", audience: "adult", level: "3.0", price: "$36", courts: "T3–T4" },
   { day: 2, start: "6:30 PM", end: "8:00 PM", name: "Pickleball 3.5 Strategy", sport: "pickleball", audience: "adult", level: "3.5", price: "$20", courts: "P1–P2" },
   { day: 2, start: "8:00 PM", end: "10:00 PM", name: "Advanced Tennis Social", sport: "tennis", audience: "adult", level: "3.5+", price: "$20", courts: "T1–T2" },
 
   { day: 3, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
-  { day: 3, start: "9:00 AM", end: "11:00 AM", name: "Women's Morning Social", sport: "tennis", audience: "adult", level: "2.5–3.5", price: "$20", courts: "T1–T3" },
+  { day: 3, start: "9:00 AM", end: "10:30 AM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "3.0–3.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
+  { day: 3, start: "10:30 AM", end: "12:00 PM", name: "Women's Morning Social", sport: "tennis", audience: "adult", level: "2.5–3.5", price: "$20", courts: "T1–T3" },
   { day: 3, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Morning Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 3, start: "12:00 PM", end: "1:00 PM", name: "Serve Lab", sport: "tennis", audience: "adult", level: "All levels", price: "$30", courts: "T4" },
   { day: 3, start: "3:30 PM", end: "4:30 PM", name: "Red Ball", sport: "tennis", audience: "junior", level: "Ages 5–7", price: "$32", courts: "T3" },
@@ -122,18 +143,21 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 3, start: "8:30 PM", end: "10:00 PM", name: "Late Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
 
   { day: 4, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
-  { day: 4, start: "8:30 AM", end: "10:00 AM", name: "Adult 3.5 Doubles Training", sport: "tennis", audience: "adult", level: "3.5", price: "$38", courts: "T1–T2" },
+  { day: 4, start: "9:00 AM", end: "10:30 AM", name: "Adult 3.5 Doubles Training", sport: "tennis", audience: "adult", level: "3.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
+  { day: 4, start: "10:30 AM", end: "12:00 PM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "3.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 4, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Dink & Reset", sport: "pickleball", audience: "adult", level: "3.0", price: "$20", courts: "P1–P2" },
   { day: 4, start: "12:00 PM", end: "1:30 PM", name: "Midday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 4, start: "3:30 PM", end: "5:00 PM", name: "Green Dot", sport: "tennis", audience: "junior", level: "Ages 9–12", price: "$38", courts: "T3–T4" },
   { day: 4, start: "4:00 PM", end: "5:30 PM", name: "Junior Pickleball Pathway", sport: "pickleball", audience: "junior", level: "Ages 9–14", price: "$20", courts: "P3–P4" },
   { day: 4, start: "5:00 PM", end: "6:30 PM", name: "High Performance Juniors", sport: "tennis", audience: "junior", level: "Tournament", price: "$48", courts: "T1–T2" },
+  { day: 4, start: "6:30 PM", end: "8:00 PM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "2.5–3.0", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 4, start: "6:30 PM", end: "7:30 PM", name: "Adult 2.5 Live Ball", sport: "tennis", audience: "adult", level: "2.5", price: "$34", courts: "T3" },
   { day: 4, start: "6:30 PM", end: "8:00 PM", name: "Pickleball 4.0 Drill", sport: "pickleball", audience: "adult", level: "4.0", price: "$20", courts: "P1–P2" },
   { day: 4, start: "8:00 PM", end: "10:00 PM", name: "Thursday Night Mixed", sport: "tennis", audience: "adult", level: "3.0+", price: "$20", courts: "T1–T4" },
 
   { day: 5, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
-  { day: 5, start: "9:00 AM", end: "10:30 AM", name: "Doubles Training 3.0", sport: "tennis", audience: "adult", level: "3.0", price: "$36", courts: "T1–T2" },
+  { day: 5, start: "9:00 AM", end: "10:30 AM", name: "Doubles Training 3.0", sport: "tennis", audience: "adult", level: "3.0", memberPrice: "$50", price: "$60", courts: "T1–T2" },
+  { day: 5, start: "10:30 AM", end: "12:00 PM", name: "Ladies Clinic", sport: "tennis", audience: "adult", level: "2.5–3.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 5, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Live Ball", sport: "pickleball", audience: "adult", level: "3.0–3.5", price: "$20", courts: "P1–P2" },
   { day: 5, start: "12:00 PM", end: "1:30 PM", name: "Lunch Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 5, start: "3:30 PM", end: "5:00 PM", name: "Friday Junior Match Play", sport: "tennis", audience: "junior", level: "Green / Yellow", price: "$28", courts: "T3–T4" },
@@ -143,12 +167,12 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
 
   { day: 6, start: "8:00 AM", end: "9:00 AM", name: "Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
   { day: 6, start: "8:00 AM", end: "9:00 AM", name: "Pickleball Clinic", sport: "pickleball", audience: "adult", level: "2.5", price: "$20", courts: "P1–P2" },
-  { day: 6, start: "9:00 AM", end: "10:30 AM", name: "Adult Clinic", sport: "tennis", audience: "adult", level: "Rallyability required", price: "$36", courts: "T1–T4" },
+  { day: 6, start: "9:00 AM", end: "10:30 AM", name: "Adult Clinic", sport: "tennis", audience: "adult", level: "Rallyability required", memberPrice: "$50", price: "$60", courts: "T1–T4" },
   { day: 6, start: "9:00 AM", end: "10:30 AM", name: "Saturday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
-  { day: 6, start: "10:30 AM", end: "12:00 PM", name: "Beginner Tennis", sport: "tennis", audience: "adult", level: "Beginner", price: "$34", courts: "T1–T2" },
+  { day: 6, start: "10:30 AM", end: "12:00 PM", name: "Beginner Tennis", sport: "tennis", audience: "adult", level: "Beginner", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 6, start: "10:30 AM", end: "11:30 AM", name: "Red Ball", sport: "tennis", audience: "junior", level: "Ages 5–7", price: "$32", courts: "T3–T4" },
   { day: 6, start: "11:30 AM", end: "12:30 PM", name: "Orange Ball", sport: "tennis", audience: "junior", level: "Ages 8–10", price: "$34", courts: "T3–T4" },
-  { day: 6, start: "12:00 PM", end: "1:30 PM", name: "Adult 3.5 Skills", sport: "tennis", audience: "adult", level: "3.5", price: "$38", courts: "T1–T2" },
+  { day: 6, start: "12:00 PM", end: "1:30 PM", name: "Adult 3.5 Skills", sport: "tennis", audience: "adult", level: "3.5", memberPrice: "$50", price: "$60", courts: "T1–T2" },
   { day: 6, start: "12:30 PM", end: "2:00 PM", name: "Green Dot", sport: "tennis", audience: "junior", level: "Ages 9–12", price: "$38", courts: "T3–T4" },
   { day: 6, start: "2:00 PM", end: "3:30 PM", name: "Yellow Ball", sport: "tennis", audience: "junior", level: "Ages 11–14", price: "$40", courts: "T3–T4" },
   { day: 6, start: "2:00 PM", end: "3:30 PM", name: "Family Pickleball Hour", sport: "pickleball", audience: "all", level: "All ages", price: "$5", courts: "P1–P4" },
@@ -158,9 +182,9 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
 
   { day: 0, start: "8:00 AM", end: "9:00 AM", name: "Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
   { day: 0, start: "8:00 AM", end: "9:00 AM", name: "Pickleball Clinic", sport: "pickleball", audience: "adult", level: "2.5", price: "$20", courts: "P1–P2" },
-  { day: 0, start: "9:00 AM", end: "10:30 AM", name: "Adult Clinic", sport: "tennis", audience: "adult", level: "Rallyability required", price: "$36", courts: "T1–T4" },
+  { day: 0, start: "9:00 AM", end: "10:30 AM", name: "Adult Clinic", sport: "tennis", audience: "adult", level: "Rallyability required", memberPrice: "$50", price: "$60", courts: "T1–T4" },
   { day: 0, start: "9:00 AM", end: "10:30 AM", name: "Sunday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
-  { day: 0, start: "10:30 AM", end: "12:00 PM", name: "Beginner Tennis", sport: "tennis", audience: "adult", level: "Beginner", price: "$34", courts: "T3–T4" },
+  { day: 0, start: "10:30 AM", end: "12:00 PM", name: "Beginner Tennis", sport: "tennis", audience: "adult", level: "Beginner", memberPrice: "$50", price: "$60", courts: "T3–T4" },
   { day: 0, start: "10:30 AM", end: "12:00 PM", name: "Junior Team Practice", sport: "tennis", audience: "junior", level: "Yellow / HP", price: "$36", courts: "T1–T2" },
   { day: 0, start: "12:30 PM", end: "2:00 PM", name: "Pickleball Round Robin", sport: "pickleball", audience: "adult", level: "3.0+", price: "$20", courts: "P1–P4" },
   { day: 0, start: "2:00 PM", end: "4:00 PM", name: "Sunday Afternoon Social", sport: "tennis", audience: "adult", level: "All levels", price: "$20", courts: "T1–T4" },
@@ -170,7 +194,7 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
 
 export const SPRING_SCHEDULE: Session[] = SPRING_SESSIONS.map((session) => ({
   ...session,
-  memberPrice: memberRate(session.price),
+  memberPrice: session.memberPrice ?? memberRate(session.price),
 }));
 
 export const JUNIOR_PATH = [
@@ -186,13 +210,13 @@ export const EVENTS = [
   { date: "Apr 24", title: "Junior Spring Kickoff", detail: "Pathway evaluations, then a parent evening" },
   { date: "May 15", title: "Friday Night Lights", detail: "Club doubles under the indoor lights" },
   { date: "May 29", title: "Memorial Day Pickleball Classic", detail: "A round robin that runs all afternoon" },
-  { date: "Jun 8–13", title: "Club Championships", detail: "Men’s singles, women’s singles, doubles, and the junior championship" },
+  { date: "Summer", title: "Club Championships", detail: "Men’s singles, women’s singles, doubles, and the junior championship" },
   { date: "Dec 18", title: "Holiday Tournament", detail: "Round-robin doubles. Anyone can play." },
 ] as const;
 
 export const CHAMPIONSHIP_DRAWS = [
-  { name: "Men’s singles", detail: "From the first round through the final." },
-  { name: "Women’s singles", detail: "Played across championship week." },
+  { name: "Men’s singles", detail: "Drawn through to the final." },
+  { name: "Women’s singles", detail: "Played through the summer." },
   { name: "Doubles", detail: "Partners enter together." },
   { name: "Junior club championship", detail: "Junior singles, drawn by age." },
 ] as const;
@@ -237,9 +261,14 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "The basics, on one court.",
   },
   "Adult 2.5 Skills": {
-    copy: "Tuesday morning for players building a rally. Contact, direction, and a few more balls in.",
+    copy: "Tuesday at nine, for players building a rally. Contact, direction, and a few more balls in.",
     who: "Adults around 2.5.",
     expect: "Drills that lead into short points.",
+  },
+  "Adult 3.0 Clinic": {
+    copy: "Monday at 10:30. Consistency, footwork, and the first patterns of the point.",
+    who: "Adults around 3.0.",
+    expect: "A coached hour and a half, then points.",
   },
   "Adult 2.5 Live Ball": {
     copy: "Live feeds and simple patterns for players who can keep a ball in play.",
@@ -266,14 +295,14 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     who: "Adults around 3.0.",
     expect: "Patterns you can take into Friday night.",
   },
-  "Ladies Doubles Lab": {
-    copy: "Monday morning doubles. Placement, communication, and a court that stays social.",
-    who: "Women at 3.0 and above.",
-    expect: "Coached doubles, then live points.",
+  "Ladies Clinic": {
+    copy: "A clinic for women. Stroke work first, then points, with a pro on the court.",
+    who: "Women, at the level listed for that hour.",
+    expect: "Ninety minutes of coaching, then a few points.",
   },
-  "Lunch Doubles": {
-    copy: "A midday doubles hit. Short enough for a workday, serious enough to count.",
-    who: "Adults at 3.0 and above.",
+  "Ladies Doubles": {
+    copy: "Tuesday at noon. Doubles for women, with partners rotating.",
+    who: "Women at 3.0 and above.",
     expect: "Live doubles, lightly coached.",
   },
   "Serve Lab": {
@@ -282,9 +311,9 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "Repetition, then a few serves under a little pressure.",
   },
   "Women's Morning Social": {
-    copy: "Wednesday morning doubles. A standing game, with room to settle in.",
+    copy: "Wednesday after the ladies clinic. A standing game, with room to settle in.",
     who: "Women from 2.5 to 3.5.",
-    expect: "Rotating partners and two hours of play.",
+    expect: "Rotating partners and an hour and a half of play.",
   },
   "Men's Singles Ladder": {
     copy: "Wednesday night singles. Challenge matches and a place on the ladder.",
