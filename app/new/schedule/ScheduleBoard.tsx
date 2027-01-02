@@ -15,13 +15,13 @@ function minutes(label: string) {
 
 export function ScheduleBoard() {
   const [day, setDay] = useState(1);
-  const [sport, setSport] = useState<Sport | "all">("all");
+  const [sport, setSport] = useState<Sport>("tennis");
   const [audience, setAudience] = useState<Audience | "all">("all");
 
   const rows = useMemo(
     () =>
       SPRING_SCHEDULE.filter((session) => session.day === day)
-        .filter((session) => sport === "all" || session.sport === sport || session.sport === "both")
+        .filter((session) => session.sport === sport || session.sport === "both")
         .filter((session) => audience === "all" || session.audience === audience || session.audience === "all")
         .sort((a, b) => minutes(a.start) - minutes(b.start)),
     [day, sport, audience]
@@ -45,7 +45,7 @@ export function ScheduleBoard() {
       </div>
 
       <div className="mt-4 flex flex-wrap gap-2">
-        {(["all", "tennis", "pickleball"] as const).map((value) => (
+        {(["tennis", "pickleball"] as const).map((value) => (
           <button
             key={value}
             type="button"
@@ -54,7 +54,7 @@ export function ScheduleBoard() {
               sport === value ? "border-[#1b3a5f] bg-[#1b3a5f] text-white" : "border-[#d9d1c1] text-[#4d5a52]"
             }`}
           >
-            {value === "all" ? "All sports" : value === "tennis" ? "Tennis" : "Pickleball"}
+            {value === "tennis" ? "Tennis" : "Pickleball"}
           </button>
         ))}
         {(["all", "junior", "adult"] as const).map((value) => (
