@@ -17,13 +17,13 @@ export default function PickleballPage() {
       </section>
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
         <p className="max-w-2xl text-[16px] leading-relaxed text-[#4d5a52]">
-          Open play at sunrise, and again at noon. Weekend mornings start with a clinic at eight, then open play at
+          Open play at 7:30, and again at noon. Weekend mornings start with a clinic at eight, then open play at
           nine. A beginner clinic Monday night. League on Wednesday. A mixer Friday after tennis. Juniors play after
           school on the same campus.
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {[
-            { title: "Open play", copy: "Sunrise, midday, and late sessions. Weekend open play starts at nine. $4, $5 non-member." },
+            { title: "Open play", copy: "7:30, midday, and late sessions. Weekend open play starts at nine. $4, $5 non-member." },
             { title: "Clinics", copy: "Weekend clinic at eight. Beginner through 4.0: dinking, resets, live ball, and doubles strategy." },
             { title: "League night", copy: "Wednesday league for 3.0+ players, plus weekend round robins and a Memorial Day classic." },
             { title: "Juniors and families", copy: "After-school pathway, a Saturday family hour at 2:00, then junior pickleball at 3:30." },

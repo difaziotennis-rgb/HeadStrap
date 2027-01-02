@@ -2,7 +2,7 @@
 
 import { useMemo, useState } from "react";
 
-const HOURS = ["7 AM", "8 AM", "9 AM", "10 AM", "11 AM", "12 PM", "1 PM", "4 PM", "5 PM", "6 PM", "7 PM", "8 PM", "9 PM"];
+const HOURS = ["7:30 AM", "8 AM", "9 AM", "10 AM", "11 AM", "12 PM", "1 PM", "4 PM", "5 PM", "6 PM", "7 PM", "8 PM", "9 PM"];
 
 export function BookBoard() {
   const [sport, setSport] = useState<"tennis" | "pickleball">("tennis");

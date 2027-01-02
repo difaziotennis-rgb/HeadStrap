@@ -25,7 +25,7 @@ export default function AboutPage() {
         </p>
         <p>
           A junior’s first red ball is at 3:30. Adult tennis starts before the drive and runs past dinner. Pickleball
-          opens at sunrise and has league on Wednesday. Both games share the building. The lounge holds the hour between
+          opens at 7:30 and has league on Wednesday. Both games share the building. The lounge holds the hour between
           them.
         </p>
         <p>

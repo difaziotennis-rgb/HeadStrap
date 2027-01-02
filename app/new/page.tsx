@@ -27,7 +27,7 @@ export default function ClubHomePage() {
               The lights stay on.
             </h1>
             <p className="mt-6 max-w-md text-[16px] leading-relaxed text-[#4d5a52] sm:text-[18px]">
-              Tennis and pickleball on Lower Butcher Road. The building opens at half past six and stays lit until ten.
+              Tennis and pickleball on Lower Butcher Road. The building opens at half past seven and stays lit until ten.
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
@@ -76,7 +76,7 @@ export default function ClubHomePage() {
         <div className="mt-12 grid gap-px bg-[#d9d1c1] md:grid-cols-3">
           {[
             {
-              time: "6:30 AM",
+              time: "7:30 AM",
               title: "Before the drive",
               body: "Early bird tennis on one side of the building. Sunrise pickleball on the other. Coffee after, then Hartford.",
             },

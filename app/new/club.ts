@@ -13,7 +13,7 @@ export const CLUB = {
   size: "44,880 sq ft",
   season: "Spring 2027",
   seasonDates: "April 5 – June 13, 2027",
-  hours: "6:30 AM – 10:00 PM daily",
+  hours: "7:30 AM – 10:00 PM daily",
   towns: [
     "Ellington",
     "Vernon",
@@ -86,8 +86,8 @@ function memberRate(nonMemberPrice: string) {
 export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
 
 const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
-  { day: 1, start: "6:30 AM", end: "7:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
-  { day: 1, start: "6:30 AM", end: "8:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
+  { day: 1, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
+  { day: 1, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Ladies Doubles Lab", sport: "tennis", audience: "adult", level: "3.0+", price: "$36", courts: "T1–T2" },
   { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Pickleball 3.0 Drill", sport: "pickleball", audience: "adult", level: "3.0", price: "$20", courts: "P1–P2" },
   { day: 1, start: "12:00 PM", end: "1:30 PM", name: "Midday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
@@ -98,7 +98,7 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 1, start: "7:00 PM", end: "8:30 PM", name: "Pickleball Beginner Clinic", sport: "pickleball", audience: "adult", level: "2.5", price: "$20", courts: "P1–P2" },
   { day: 1, start: "8:00 PM", end: "10:00 PM", name: "Monday Night Tennis Social", sport: "tennis", audience: "adult", level: "All levels", price: "$20", courts: "T2–T4" },
 
-  { day: 2, start: "6:30 AM", end: "8:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
+  { day: 2, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 2, start: "8:30 AM", end: "10:00 AM", name: "Adult 2.5 Skills", sport: "tennis", audience: "adult", level: "2.5", price: "$34", courts: "T1–T2" },
   { day: 2, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Live Ball", sport: "pickleball", audience: "adult", level: "3.0–3.5", price: "$20", courts: "P1–P2" },
   { day: 2, start: "12:00 PM", end: "1:30 PM", name: "Lunch Doubles", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T3–T4" },
@@ -109,7 +109,7 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 2, start: "6:30 PM", end: "8:00 PM", name: "Pickleball 3.5 Strategy", sport: "pickleball", audience: "adult", level: "3.5", price: "$20", courts: "P1–P2" },
   { day: 2, start: "8:00 PM", end: "10:00 PM", name: "Advanced Tennis Social", sport: "tennis", audience: "adult", level: "3.5+", price: "$20", courts: "T1–T2" },
 
-  { day: 3, start: "6:30 AM", end: "7:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
+  { day: 3, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
   { day: 3, start: "9:00 AM", end: "11:00 AM", name: "Women's Morning Social", sport: "tennis", audience: "adult", level: "2.5–3.5", price: "$20", courts: "T1–T3" },
   { day: 3, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Morning Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 3, start: "12:00 PM", end: "1:00 PM", name: "Serve Lab", sport: "tennis", audience: "adult", level: "All levels", price: "$30", courts: "T4" },
@@ -120,7 +120,7 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 3, start: "7:00 PM", end: "8:30 PM", name: "Pickleball League Night", sport: "pickleball", audience: "adult", level: "3.0+", price: "$20", courts: "P1–P4" },
   { day: 3, start: "8:30 PM", end: "10:00 PM", name: "Late Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
 
-  { day: 4, start: "6:30 AM", end: "8:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
+  { day: 4, start: "7:30 AM", end: "9:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
   { day: 4, start: "8:30 AM", end: "10:00 AM", name: "Adult 3.5 Doubles Training", sport: "tennis", audience: "adult", level: "3.5", price: "$38", courts: "T1–T2" },
   { day: 4, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Dink & Reset", sport: "pickleball", audience: "adult", level: "3.0", price: "$20", courts: "P1–P2" },
   { day: 4, start: "12:00 PM", end: "1:30 PM", name: "Midday Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
@@ -131,7 +131,7 @@ const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 4, start: "6:30 PM", end: "8:00 PM", name: "Pickleball 4.0 Drill", sport: "pickleball", audience: "adult", level: "4.0", price: "$20", courts: "P1–P2" },
   { day: 4, start: "8:00 PM", end: "10:00 PM", name: "Thursday Night Mixed", sport: "tennis", audience: "adult", level: "3.0+", price: "$20", courts: "T1–T4" },
 
-  { day: 5, start: "6:30 AM", end: "7:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
+  { day: 5, start: "7:30 AM", end: "8:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$15", courts: "T1–T2" },
   { day: 5, start: "9:00 AM", end: "10:30 AM", name: "Doubles Training 3.0", sport: "tennis", audience: "adult", level: "3.0", price: "$36", courts: "T1–T2" },
   { day: 5, start: "9:00 AM", end: "10:30 AM", name: "Pickleball Live Ball", sport: "pickleball", audience: "adult", level: "3.0–3.5", price: "$20", courts: "P1–P2" },
   { day: 5, start: "12:00 PM", end: "1:30 PM", name: "Lunch Pickleball Open", sport: "pickleball", audience: "all", level: "All levels", price: "$5", courts: "P1–P4" },
@@ -426,7 +426,7 @@ const SESSION_DETAILS: Record<string, SessionDetail> = {
     expect: "Short matches and a clear rotation.",
   },
   "Pickleball Sunrise Open Play": {
-    copy: "Open courts at sunrise. Arrive, rotate, and play.",
+    copy: "Open courts at 7:30. Arrive, rotate, and play.",
     who: "Players at any level.",
     expect: "Open play, not a clinic.",
   },
