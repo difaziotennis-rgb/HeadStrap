@@ -217,6 +217,7 @@ export const EVENTS = [
   { date: "May 15", title: "Friday Night Lights", detail: "Club doubles under the indoor lights" },
   { date: "May 29", title: "Memorial Day Pickleball Classic", detail: "A round robin that runs all afternoon" },
   { date: "Jun 8–13", title: "Club Championships", detail: "Men’s singles, women’s singles, doubles, and the junior championship" },
+  { date: "Dec 18", title: "Holiday Tournament", detail: "Round-robin doubles. Anyone can play." },
 ] as const;
 
 export const CHAMPIONSHIP_DRAWS = [
@@ -225,3 +226,10 @@ export const CHAMPIONSHIP_DRAWS = [
   { name: "Doubles", detail: "One doubles draw. Partners enter together." },
   { name: "Junior club championship", detail: "Junior singles for the pathway, from Green Dot through High Performance." },
 ] as const;
+
+export const HOLIDAY_TOURNAMENT = {
+  date: "December 18",
+  time: "Saturday · 4:00–8:00 PM",
+  memberPrice: "$36",
+  guestPrice: "$45",
+} as const;

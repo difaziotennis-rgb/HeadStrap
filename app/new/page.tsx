@@ -187,9 +187,9 @@ export default function ClubHomePage() {
       </section>
 
       <section className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
-        <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">Spring 2027</p>
-        <h2 className="mt-2 font-[family-name:var(--font-erc-display)] text-[34px] tracking-tight">The season</h2>
-        <ul className="mt-8 grid gap-px bg-[#d9d1c1] sm:grid-cols-2 lg:grid-cols-5">
+        <p className="text-[11px] uppercase tracking-[0.28em] text-[#6d7a70]">The club year</p>
+        <h2 className="mt-2 font-[family-name:var(--font-erc-display)] text-[34px] tracking-tight">The calendar</h2>
+        <ul className="mt-8 grid gap-px bg-[#d9d1c1] sm:grid-cols-2 lg:grid-cols-3">
           {EVENTS.map((event) => (
             <li key={event.title} className="bg-[#f4f0e6] p-4">
               <p className="text-[11px] uppercase tracking-[0.18em] text-[#6d7a70]">{event.date}</p>

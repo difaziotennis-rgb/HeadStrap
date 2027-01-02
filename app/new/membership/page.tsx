@@ -40,8 +40,8 @@ export default function MembershipPage() {
         ))}
       </div>
       <p className="mt-8 text-[13px] text-[#4d5a52]">
-        Member court rates first: $25 prime / $18 non-prime. Non-member $45 per court, per hour, booked one day ahead.
-        Guests of members: two complimentary visits, then $10.
+        $25 prime / $18 non-prime. Non-member $45 per court, per hour, booked one day ahead. Guests of members: two
+        complimentary visits, then $10.
       </p>
     </main>
   );

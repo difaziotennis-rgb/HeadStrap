@@ -13,7 +13,6 @@ export function SessionPrice({
   return (
     <p className="text-right leading-tight">
       <span className={`block text-[14px] font-medium ${memberClass}`}>{session.memberPrice}</span>
-      <span className={`block text-[11px] ${guestClass}`}>member</span>
       <span className={`mt-1 block text-[12px] ${guestClass}`}>{session.price} non-member</span>
     </p>
   );
