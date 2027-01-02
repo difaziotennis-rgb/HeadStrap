@@ -23,7 +23,7 @@ export default function PickleballPage() {
         </p>
         <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
           {[
-            { title: "Open play", copy: "Sunrise, midday, and late sessions. Weekend open play starts at nine. $10, $12 non-member." },
+            { title: "Open play", copy: "Sunrise, midday, and late sessions. Weekend open play starts at nine. $4, $5 non-member." },
             { title: "Clinics", copy: "Weekend clinic at eight. Beginner through 4.0: dinking, resets, live ball, and doubles strategy." },
             { title: "League night", copy: "Wednesday league for 3.0+ players, plus weekend round robins and a Memorial Day classic." },
             { title: "Juniors and families", copy: "After-school pathway, a Saturday family hour at 2:00, then junior pickleball at 3:30." },
@@ -37,7 +37,7 @@ export default function PickleballPage() {
         <div className="mt-10 border border-[#d9d1c1] bg-[#ebe4d4] p-6">
           <h2 className="font-[family-name:var(--font-erc-display)] text-[28px]">Court rates</h2>
           <p className="mt-3 text-[14px] leading-relaxed text-[#4d5a52]">
-            $25 prime / $18 non-prime per court, per hour. Non-member $45. Year-round members play with no court fees
+            $25 prime / $18 non-prime per court, per hour. Non-member $45. Members play with no court fees
             May 1 – September 30.
           </p>
         </div>

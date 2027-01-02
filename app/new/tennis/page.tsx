@@ -5,8 +5,8 @@ import Link from "next/link";
 export const metadata: Metadata = { title: "Tennis" };
 
 const BLOCKS = [
-  { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30. A first rally, a first serve, a first hour back on court." },
-  { title: "More points", copy: "Weekend adult clinic at 9:00, rally required. Cardio at 8:00 Saturday and Sunday, and before the workday." },
+  { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30. A first rally, a first serve, a first clinic back on court." },
+  { title: "More points", copy: "Weekend adult clinic at 9:00, rallyability required. Cardio at 8:00 Saturday and Sunday, and before the workday." },
   { title: "A standing match", copy: "Men’s ladder, women’s morning social, Friday doubles, Sunday club night." },
   { title: "An hour with a pro", copy: "Private and semi-private lessons on the indoor courts, year-round." },
 ];

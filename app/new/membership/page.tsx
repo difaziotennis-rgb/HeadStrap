@@ -11,9 +11,9 @@ export default function MembershipPage() {
       <PageIntro
         kicker="Membership"
         title="A standing hour."
-        copy="Year-round membership is tennis and pickleball, fourteen days to book, and no court fees from May through September. Winter plans cover the indoor months. Rates below follow the club’s current published fees and are subject to 10% tax."
+        copy="Membership is tennis and pickleball, fourteen days to book, and no court fees from May through September. Rates below are subject to 10% tax."
       />
-      <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
         {MEMBERSHIPS.map((plan) => (
           <div key={plan.id} className={`p-6 ${plan.featured ? "bg-[#14211b] text-[#f4f0e6]" : "bg-[#f7f3ea]"}`}>
             <p className={`text-[11px] uppercase tracking-[0.18em] ${plan.featured ? "text-[#d8c7a2]" : "text-[#6d7a70]"}`}>
@@ -34,7 +34,7 @@ export default function MembershipPage() {
                 plan.featured ? "border-[#f4f0e6] text-[#f4f0e6]" : "border-[#14211b] text-[#14211b]"
               }`}
             >
-              Ask about this plan
+              Ask about membership
             </Link>
           </div>
         ))}
