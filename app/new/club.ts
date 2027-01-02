@@ -31,6 +31,7 @@ export const NAV = [
   { href: "/new/schedule", label: "Schedule" },
   { href: "/new/juniors", label: "Juniors" },
   { href: "/new/tennis", label: "Tennis" },
+  { href: "/new/lessons", label: "Lessons" },
   { href: "/new/pickleball", label: "Pickleball" },
   { href: "/new/membership", label: "Membership" },
   { href: "/new/events", label: "Events" },
