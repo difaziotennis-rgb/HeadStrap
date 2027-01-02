@@ -2,6 +2,7 @@
 
 import { useMemo, useState } from "react";
 import { DAYS, SPRING_SCHEDULE, type Audience, type Sport } from "../club";
+import { SessionPrice } from "../SessionPrice";
 
 const DAY_ORDER = [1, 2, 3, 4, 5, 6, 0];
 
@@ -84,7 +85,7 @@ export function ScheduleBoard() {
                 {session.level} · {session.courts} · {session.sport}
               </p>
             </div>
-            <p className="text-[14px] font-medium">{session.price}</p>
+            <SessionPrice session={session} />
           </li>
         ))}
         {rows.length === 0 && <li className="px-4 py-8 text-center text-[14px] text-[#4d5a52]">No sessions match those filters.</li>}

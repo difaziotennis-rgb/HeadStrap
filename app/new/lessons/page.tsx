@@ -17,8 +17,8 @@ export default function LessonsPage() {
           />
           <div className="mt-8 grid gap-px bg-[#d9d1c1] sm:grid-cols-2">
             {[
-              { label: "Private tennis", value: "From $85 / hour" },
-              { label: "Private pickleball", value: "From $75 / hour" },
+              { label: "Private tennis", value: "From $85 member · $105 non-member" },
+              { label: "Private pickleball", value: "From $75 member · $95 non-member" },
               { label: "Semi-private", value: "Two players, one court" },
               { label: "Junior privates", value: "Pathway placement included" },
             ].map((item) => (

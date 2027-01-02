@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { JUNIOR_PATH, SPRING_SCHEDULE, type Session } from "../club";
+import { SessionPrice } from "../SessionPrice";
 
 export const metadata: Metadata = { title: "Juniors" };
 
@@ -94,7 +95,7 @@ export default function JuniorsPage() {
                           {session.name !== group.name ? ` · ${session.name}` : ""}
                         </span>
                       </p>
-                      <p className="text-[13px] font-medium">{session.price}</p>
+                      <SessionPrice session={session} />
                     </li>
                   ))}
                 </ul>

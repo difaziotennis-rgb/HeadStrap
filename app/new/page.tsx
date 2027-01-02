@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { CLUB, EVENTS, SPRING_SCHEDULE } from "./club";
+import { SessionPrice } from "./SessionPrice";
 
 const featuredNames = [
   "Ladies Doubles Lab",
@@ -171,7 +172,7 @@ export default function ClubHomePage() {
                       {session.start} · {session.level}
                     </p>
                   </div>
-                  <p className="text-[13px] text-[#d8c7a2]">{session.price}</p>
+                  <SessionPrice session={session} tone="dark" />
                 </li>
               ))}
             </ul>

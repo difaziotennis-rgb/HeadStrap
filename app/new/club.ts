@@ -109,13 +109,19 @@ export type Session = {
   sport: Sport;
   audience: Audience;
   level: string;
+  memberPrice: string;
   price: string;
   courts: string;
 };
 
+function memberRate(nonMemberPrice: string) {
+  const amount = Number(nonMemberPrice.replace("$", ""));
+  return `$${Math.round(amount * 0.8)}`;
+}
+
 export const DAYS = ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"] as const;
 
-export const SPRING_SCHEDULE: Session[] = [
+const SPRING_SESSIONS: Omit<Session, "memberPrice">[] = [
   { day: 1, start: "6:30 AM", end: "7:30 AM", name: "Early Bird Cardio Tennis", sport: "tennis", audience: "adult", level: "3.0+", price: "$28", courts: "T1–T2" },
   { day: 1, start: "6:30 AM", end: "8:00 AM", name: "Pickleball Sunrise Open Play", sport: "pickleball", audience: "all", level: "All levels", price: "$12", courts: "P1–P4" },
   { day: 1, start: "9:00 AM", end: "10:30 AM", name: "Ladies Doubles Lab", sport: "tennis", audience: "adult", level: "3.0+", price: "$36", courts: "T1–T2" },
@@ -190,6 +196,11 @@ export const SPRING_SCHEDULE: Session[] = [
   { day: 0, start: "4:00 PM", end: "6:00 PM", name: "Sunday Pickleball Social", sport: "pickleball", audience: "adult", level: "All levels", price: "$18", courts: "P1–P4" },
   { day: 0, start: "6:00 PM", end: "8:00 PM", name: "Club Doubles Night", sport: "both", audience: "adult", level: "All levels", price: "$20", courts: "T1–T2 · P1–P2" },
 ];
+
+export const SPRING_SCHEDULE: Session[] = SPRING_SESSIONS.map((session) => ({
+  ...session,
+  memberPrice: memberRate(session.price),
+}));
 
 export const JUNIOR_PATH = [
   { name: "Red Ball", ages: "5–7", copy: "Foam balls, smaller courts, and the first habits: ready position, rally, and fun." },
