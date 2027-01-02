@@ -10,7 +10,7 @@ export default function BookPage() {
       <PageIntro
         kicker="Courts"
         title="Book a court"
-        copy="Tennis or pickleball, then an open hour. $25 prime / $18 non-prime. Non-member $45. This screen is a design mock and does not hold a real court."
+        copy="Tennis or pickleball, then an open hour. $25 prime / $18 non-prime. Non-member $45."
       />
       <div className="mt-8">
         <BookBoard />

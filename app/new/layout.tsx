@@ -45,6 +45,18 @@ export default function ClubLayout({ children }: { children: React.ReactNode }) 
           <div>
             <p className="text-[10px] uppercase tracking-[0.22em] text-[#8fa396]">Club</p>
             <div className="mt-3 flex flex-col gap-2 text-[13px]">
+              <Link href="/new/now" className="hover:text-white">
+                Right now
+              </Link>
+              <Link href="/new/intro" className="hover:text-white">
+                A first visit
+              </Link>
+              <Link href="/new/member" className="hover:text-white">
+                Members
+              </Link>
+              <Link href="/new/hire" className="hover:text-white">
+                Private hire
+              </Link>
               <Link href="/new/facilities" className="hover:text-white">
                 Facilities
               </Link>

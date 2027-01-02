@@ -15,28 +15,28 @@ export const LESSON_PROS: LessonPro[] = [
   {
     id: "derek",
     name: "Derek DiFazio",
-    title: "Director",
+    title: "Director of Junior Tennis",
     image: "/derek-bio.png",
     imageAlt: "Derek DiFazio",
     memberRate: "$165",
     guestRate: "$175",
     mode: "request",
-    bio: "An hour with the director, arranged personally.",
+    bio: "National doubles champion. No. 1 singles and doubles at Clemson.",
     longBio:
-      "Derek played No. 1 singles and doubles at Clemson, reached a top-25 ITA doubles ranking, and competed on the ATP tour. He later rebuilt the Manhattanville tennis programs and now teaches players who want a clearer hour on court.",
+      "A native New Yorker, Derek has more than fifteen years of coaching, from a first lesson to Division I and the professional game. He is a national doubles champion as both a junior and an adult, and was ranked as high as No. 1 in New York and the Eastern Section. At Clemson he played No. 1 singles and doubles, reached a top-25 ITA ranking, and earned an ATP singles ranking while competing professionally.",
   },
   {
     id: "nick",
     name: "Nick Schlapak",
-    title: "Teaching professional",
+    title: "Director of Adult Tennis",
     image: "/erc/nick-schlapak.jpg",
     imageAlt: "Nick Schlapak",
     memberRate: "$100",
     guestRate: "$110",
     mode: "book",
-    bio: "Open hours on the board. Book the hour that fits.",
+    bio: "Lettered four years at Manhattanville, and captained the team.",
     longBio:
-      "Nick played and captained Manhattanville tennis, then served as assistant director of tennis at Columbia, where he helped reopen the Milstein Family Tennis Center. He teaches adults and juniors, privately and in groups, with a full hour and a clear plan for the next one.",
+      "Nick lettered four years at Manhattanville and captained the team. As a junior he was named Skyline Conference Player of the Week. As a senior he won the deciding match in the Skyline championship, the point that sent the program to the NCAA Tournament for the first time. He later served as assistant director of tennis at Columbia, where he helped reopen the Milstein Family Tennis Center.",
   },
 ];
 

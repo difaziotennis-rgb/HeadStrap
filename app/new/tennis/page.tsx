@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
+import { PlayList } from "./PlayList";
 
 export const metadata: Metadata = { title: "Tennis" };
 
@@ -8,7 +9,7 @@ const BLOCKS = [
   { title: "A first class", copy: "Welcome to Tennis on Monday night. Beginner tennis Saturday and Sunday at 10:30. A first rally, a first serve, a first clinic back on court." },
   { title: "More points", copy: "Weekend adult clinic at 9:00, rallyability required. Cardio at 8:00 Saturday and Sunday, and before the workday." },
   { title: "A standing match", copy: "Men’s ladder, women’s morning social, Friday doubles, Sunday club night." },
-  { title: "An hour with a pro", copy: "Derek by request. Nick on the hours listed under Lessons." },
+  { title: "An hour with a pro", copy: "A private hour with one of the club professionals." },
 ];
 
 export default function TennisPage() {
@@ -46,7 +47,11 @@ export default function TennisPage() {
           <Link href="/new/lessons" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
             Private lessons
           </Link>
+          <Link href="/new/intro" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
+            A first visit
+          </Link>
         </div>
+        <PlayList />
       </section>
     </main>
   );

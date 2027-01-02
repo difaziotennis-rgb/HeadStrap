@@ -43,6 +43,13 @@ export default function MembershipPage() {
         $25 prime / $18 non-prime. Non-member $45 per court, per hour, booked one day ahead. Guests of members: two
         complimentary visits, then $10.
       </p>
+      <p className="mt-3 text-[13px] text-[#4d5a52]">
+        Already a member?{" "}
+        <Link href="/new/member" className="underline">
+          Sign in
+        </Link>{" "}
+        to see the membership and the hours already booked.
+      </p>
     </main>
   );
 }

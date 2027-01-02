@@ -2,6 +2,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { CLUB, EVENTS, SPRING_SCHEDULE } from "./club";
 import { SessionPrice } from "./SessionPrice";
+import { LiveBoard } from "./now/LiveBoard";
 
 const featuredNames = [
   "Ladies Doubles Lab",
@@ -37,10 +38,10 @@ export default function ClubHomePage() {
                 This week
               </Link>
               <Link
-                href="/new/visit"
+                href="/new/intro"
                 className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#14211b]"
               >
-                Visit
+                A first visit
               </Link>
             </div>
           </div>
@@ -65,6 +66,15 @@ export default function ClubHomePage() {
           {CLUB.towns.map((town) => (
             <span key={town}>{town}</span>
           ))}
+        </div>
+      </section>
+
+      <section className="border-b border-[#d9d1c1] bg-[#f7f3ea]">
+        <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6 sm:py-16">
+          <LiveBoard compact />
+          <Link href="/new/now" className="mt-6 inline-flex text-[13px] uppercase tracking-[0.16em] hover:underline">
+            The courts in full
+          </Link>
         </div>
       </section>
 
@@ -217,6 +227,9 @@ export default function ClubHomePage() {
           </Link>
           <Link href="/new/membership" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
             Membership
+          </Link>
+          <Link href="/new/hire" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
+            Private hire
           </Link>
         </div>
       </section>

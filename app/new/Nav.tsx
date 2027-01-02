@@ -43,6 +43,14 @@ export function Nav() {
               );
             })}
             <Link
+              href="/new/member"
+              className={`text-[13px] tracking-wide ${
+                pathname === "/new/member" ? "text-[#14211b]" : "text-[#5b675f] hover:text-[#14211b]"
+              }`}
+            >
+              Members
+            </Link>
+            <Link
               href="/new/book"
               className="border border-[#14211b] bg-[#14211b] px-4 py-2 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6] hover:bg-[#1c3328]"
             >
@@ -74,6 +82,12 @@ export function Nav() {
                   {item.label}
                 </Link>
               ))}
+              <Link href="/new/member" onClick={() => setOpen(false)} className="border-b border-[#e6dfd0] py-3 text-[15px]">
+                Members
+              </Link>
+              <Link href="/new/intro" onClick={() => setOpen(false)} className="border-b border-[#e6dfd0] py-3 text-[15px]">
+                A first visit
+              </Link>
               <Link href="/new/facilities" onClick={() => setOpen(false)} className="border-b border-[#e6dfd0] py-3 text-[15px]">
                 Facilities
               </Link>

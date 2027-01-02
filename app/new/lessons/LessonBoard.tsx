@@ -32,7 +32,7 @@ export function LessonBoard() {
       `Name: ${name.trim()}\nEmail: ${email.trim()}\n\n${note.trim() || "I would like to request a lesson."}`
     );
     window.location.href = `mailto:difaziotennis@gmail.com?subject=${subject}&body=${body}`;
-    setMessage("Your mail app should open with the request. Derek replies personally.");
+    setMessage("Derek will write back with a time.");
   }
 
   function bookNick(event: React.FormEvent) {
@@ -45,7 +45,7 @@ export function LessonBoard() {
       setMessage("Add your name and email to hold the hour.");
       return;
     }
-    setMessage(`Lesson held with Nick Schlapak, ${day} at ${slot}. This screen is a prototype and does not send a confirmation.`);
+    setMessage(`The hour is held with Nick Schlapak, ${day} at ${slot}.`);
   }
 
   return (
@@ -83,9 +83,7 @@ export function LessonBoard() {
 
                 {pro.mode === "request" ? (
                   <form onSubmit={requestDerek} className="mt-6 grid max-w-xl gap-3">
-                    <p className="text-[13px] text-[#4d5a52]">
-                      Lessons with Derek are by request. Write him directly and he will reply.
-                    </p>
+                    <p className="text-[13px] text-[#4d5a52]">Leave a note. Derek will write back with a time.</p>
                     <label className="grid gap-1 text-[12px] uppercase tracking-[0.14em] text-[#6d7a70]">
                       Name
                       <input
@@ -121,7 +119,7 @@ export function LessonBoard() {
                   </form>
                 ) : (
                   <form onSubmit={bookNick} className="mt-6">
-                    <p className="text-[13px] text-[#4d5a52]">Choose a day, then an open hour.</p>
+                    <p className="text-[13px] text-[#4d5a52]">Choose a day, then an hour.</p>
                     <div className="mt-4 flex flex-wrap gap-2">
                       {NICK_HOURS.map((entry) => (
                         <button

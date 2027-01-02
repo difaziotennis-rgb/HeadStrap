@@ -77,11 +77,10 @@ export function BookBoard() {
       <div className="mt-5 border border-[#d9d1c1] bg-[#ebe4d4] p-5">
         {picked ? (
           <p className="text-[14px]">
-            Prototype hold: <span className="font-medium">{picked.replace("-", " · ")}</span>. Live booking would confirm
-            here. This screen is a design mock only.
+            <span className="font-medium">{picked.replace("-", " · ")}</span> is selected.
           </p>
         ) : (
-          <p className="text-[14px] text-[#4d5a52]">Tap an open hour to preview a reservation. No booking is created.</p>
+          <p className="text-[14px] text-[#4d5a52]">Choose an open hour.</p>
         )}
       </div>
     </div>

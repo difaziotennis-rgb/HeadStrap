@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { CLUB } from "../club";
 import { PageIntro } from "../PageIntro";
 
@@ -10,7 +11,7 @@ export default function VisitPage() {
       <PageIntro
         kicker="Visit"
         title="Lower Butcher Road"
-        copy="Court shoes. A racquet or paddle from the desk if you need one. Spring hours below are the proposed club day."
+        copy="Court shoes. A racquet or paddle from the desk is $5. Spring hours below are the proposed club day."
       />
       <div className="mt-8 border border-[#d9d1c1] bg-[#f7f3ea] p-6">
         <p className="text-[18px] font-medium">
@@ -39,8 +40,21 @@ export default function VisitPage() {
             {CLUB.email}
           </a>
         </p>
-        <p>Court shoes required. Racquet and paddle rental available at the desk.</p>
-        <p>This visit page is part of the design prototype. Messages are not sent from here.</p>
+        <p>Court shoes required. Borrowing a racquet or paddle is $5. Stringing is $50 plus the cost of string.</p>
+        <p>
+          A first visit is a complimentary thirty minutes on court, then a walk through the building.{" "}
+          <Link href="/new/intro" className="underline">
+            Ask for a time
+          </Link>
+          .
+        </p>
+        <p>
+          One court, two courts, four courts, or the whole club can be held for a birthday or a company night.{" "}
+          <Link href="/new/hire" className="underline">
+            Private hire
+          </Link>
+          .
+        </p>
       </div>
     </main>
   );
