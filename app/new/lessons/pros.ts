@@ -21,9 +21,9 @@ export const LESSON_PROS: LessonPro[] = [
     memberRate: "$165",
     guestRate: "$175",
     mode: "request",
-    bio: "National doubles champion. No. 1 singles and doubles at Clemson.",
+    bio: "National doubles champion. No. 1 singles and doubles at Clemson University.",
     longBio:
-      "A native New Yorker, Derek has more than fifteen years of coaching, from a first lesson to Division I and the professional game. He is a national doubles champion as both a junior and an adult, and was ranked as high as No. 1 in New York and the Eastern Section. At Clemson he played No. 1 singles and doubles, reached a top-25 ITA ranking, and earned an ATP singles ranking while competing professionally.",
+      "A native New Yorker, Derek has more than fifteen years of coaching, from a first lesson to Division I and the professional game. He is a national doubles champion as both a junior and an adult, and was ranked as high as No. 1 in New York and the Eastern Section. At Clemson University he played No. 1 singles and doubles, reached a top-25 ITA ranking, and earned an ATP singles ranking while competing professionally.",
   },
   {
     id: "nick",
@@ -34,9 +34,9 @@ export const LESSON_PROS: LessonPro[] = [
     memberRate: "$100",
     guestRate: "$110",
     mode: "book",
-    bio: "Lettered four years at Manhattanville, and captained the team.",
+    bio: "Lettered four years at Manhattanville College, and captained the team.",
     longBio:
-      "Nick lettered four years at Manhattanville and captained the team. As a junior he was named Skyline Conference Player of the Week. As a senior he won the deciding match in the Skyline championship, the point that sent the program to the NCAA Tournament for the first time. He later served as assistant director of tennis at Columbia, where he helped reopen the Milstein Family Tennis Center.",
+      "Nick lettered four years at Manhattanville College and captained the team. As a junior he was named Skyline Conference Player of the Week. As a senior he won the deciding match in the Skyline championship, the point that sent the program to the NCAA Tournament for the first time. He later served as assistant director of tennis at Columbia University, where he helped reopen the Milstein Family Tennis Center.",
   },
   {
     id: "scott",
@@ -78,7 +78,7 @@ export const LESSON_PROS: LessonPro[] = [
     image: "/erc/pros/lexi-kubas.jpg",
     imageAlt: "Lexi Kubas",
     mode: "inquire",
-    bio: "Ellington captain. CIAC Open finalist. Division I at Indiana.",
+    bio: "Ellington captain. CIAC Open finalist. Division I at Indiana University.",
     longBio:
       "An Ellington native, Lexi played high school tennis at Kingswood-Oxford and at Ellington High School, where she was captain and a finalist in the 2019 CIAC Girls Tennis Open. She went on to play Division I tennis at Indiana University. She teaches junior classes at the club, with a hard-hitting game and a clear, encouraging hour on court.",
   },
@@ -101,7 +101,7 @@ export const LESSON_PROS: LessonPro[] = [
     mode: "inquire",
     bio: "Belchertown girls coach. Springfield College tennis. Former USTA NJTL director.",
     longBio:
-      "Alanna coaches girls tennis at Belchertown High School and teaches literature, writing, and journalism at Springfield College. She played college tennis at Springfield, and previously directed educational and tennis programming for the USTA National Junior Tennis and Learning program Moving On Up in Springfield. She teaches junior and adult classes at the club.",
+      "Alanna coaches girls tennis at Belchertown High School and teaches literature, writing, and journalism at Springfield College. She played college tennis at Springfield College, and previously directed educational and tennis programming for the USTA National Junior Tennis and Learning program Moving On Up in Springfield. She teaches junior and adult classes at the club.",
   },
   {
     id: "rahul",
