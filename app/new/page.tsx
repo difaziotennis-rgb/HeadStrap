@@ -32,16 +32,16 @@ export default function ClubHomePage() {
             </p>
             <div className="mt-8 flex flex-wrap gap-3">
               <Link
-                href="/new/schedule"
+                href="/new/intro"
                 className="border border-[#14211b] bg-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6]"
               >
-                The week
+                A first visit
               </Link>
               <Link
-                href="/new/intro"
+                href="/new/schedule"
                 className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#14211b]"
               >
-                A first visit
+                The week
               </Link>
             </div>
           </div>
@@ -58,6 +58,26 @@ export default function ClubHomePage() {
               <p className="mt-1 font-[family-name:var(--font-erc-display)] text-[28px]">Lower Butcher Road</p>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section className="border-b border-[#d9d1c1] bg-[#1b3a5f] text-white">
+        <div className="mx-auto flex max-w-6xl flex-col gap-6 px-4 py-10 sm:flex-row sm:items-end sm:justify-between sm:px-6 sm:py-12">
+          <div>
+            <p className="text-[11px] uppercase tracking-[0.28em] text-[#d8c7a2]">A first visit</p>
+            <h2 className="mt-3 max-w-xl font-[family-name:var(--font-erc-display)] text-[34px] leading-[1.02] tracking-tight sm:text-[44px]">
+              Thirty minutes on court.
+            </h2>
+            <p className="mt-3 max-w-xl text-[16px] leading-relaxed text-white/80">
+              Then a tour of the club. Complimentary. Court shoes required.
+            </p>
+          </div>
+          <Link
+            href="/new/intro"
+            className="inline-flex w-fit border border-white bg-white px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#1b3a5f]"
+          >
+            Ask for a time
+          </Link>
         </div>
       </section>
 
@@ -219,9 +239,12 @@ export default function ClubHomePage() {
         </p>
         <div className="mt-8 flex flex-wrap justify-center gap-3">
           <Link
-            href="/new/book"
+            href="/new/intro"
             className="border border-[#14211b] bg-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6]"
           >
+            A first visit
+          </Link>
+          <Link href="/new/book" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">
             Book a court
           </Link>
           <Link href="/new/membership" className="border border-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em]">

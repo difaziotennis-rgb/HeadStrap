@@ -1,5 +1,4 @@
 import type { Metadata } from "next";
-import Link from "next/link";
 import { PageIntro } from "../PageIntro";
 import { LessonBoard } from "./LessonBoard";
 
@@ -13,13 +12,6 @@ export default function LessonsPage() {
         title="Private lessons"
         copy="An hour with Derek, Nick, or one of the club professionals."
       />
-      <p className="mt-4 max-w-2xl text-[14px] text-[#4d5a52]">
-        A first visit is thirty minutes on court, then a tour of the club.{" "}
-        <Link href="/new/intro" className="underline">
-          Ask for a time
-        </Link>
-        .
-      </p>
       <LessonBoard />
     </main>
   );
