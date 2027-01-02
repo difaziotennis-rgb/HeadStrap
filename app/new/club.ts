@@ -224,7 +224,7 @@ export const CHAMPIONSHIP_DRAWS = [
   { name: "Men’s singles", detail: "The men’s draw, from first round through the final." },
   { name: "Women’s singles", detail: "The women’s draw, played across championship week." },
   { name: "Doubles", detail: "One doubles draw. Partners enter together." },
-  { name: "Junior club championship", detail: "Junior singles for the pathway, from Green Dot through High Performance." },
+  { name: "Junior club championship", detail: "Junior singles, drawn by age." },
 ] as const;
 
 export const HOLIDAY_TOURNAMENT = {
