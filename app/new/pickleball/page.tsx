@@ -37,8 +37,7 @@ export default function PickleballPage() {
         <div className="mt-10 border border-[#d9d1c1] bg-[#ebe4d4] p-6">
           <h2 className="font-[family-name:var(--font-erc-display)] text-[28px]">Court rates</h2>
           <p className="mt-3 text-[14px] leading-relaxed text-[#4d5a52]">
-            $25 prime / $18 non-prime per court, per hour. Non-member $45. Members play with no court fees
-            May 1 – September 30.
+            $25 prime / $18 non-prime per court, per hour. Non-member $45.
           </p>
         </div>
         <Link

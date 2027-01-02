@@ -11,7 +11,7 @@ export default function MembershipPage() {
       <PageIntro
         kicker="Membership"
         title="A standing hour."
-        copy="Membership is tennis and pickleball, fourteen days to book, and no court fees from May through September. Rates below are subject to 10% tax."
+        copy="Membership is tennis and pickleball, with member court rates year-round and fourteen days to book. Rates below are subject to 10% tax."
       />
       <div className="mt-10 grid gap-px bg-[#d9d1c1] md:grid-cols-2">
         {MEMBERSHIPS.map((plan) => (

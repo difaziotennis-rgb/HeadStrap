@@ -46,7 +46,6 @@ export const MEMBERSHIPS = [
     period: "per year",
     featured: true,
     points: [
-      "No court fees May 1 – Sept 30",
       "Member rates $25 prime / $18 non-prime",
       "Book 14 days ahead",
       "Permanent court time eligible",
@@ -59,7 +58,7 @@ export const MEMBERSHIPS = [
     price: "$249",
     period: "ages 3–18",
     featured: false,
-    points: ["Member court rates", "Junior pathway priority", "Book 14 days ahead", "No summer court fees"],
+    points: ["Member court rates", "Junior pathway priority", "Book 14 days ahead"],
   },
 ] as const;
 
