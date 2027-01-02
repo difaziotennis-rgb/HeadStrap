@@ -1,13 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
-import { Fraunces, Outfit } from "next/font/google";
+import { Newsreader, Outfit } from "next/font/google";
 import { Nav } from "./Nav";
 import { Mark } from "./Mark";
 import { CLUB } from "./club";
 
-const display = Fraunces({
+const display = Newsreader({
   subsets: ["latin"],
-  axes: ["opsz", "SOFT", "WONK"],
   variable: "--font-erc-display",
 });
 
@@ -28,7 +27,7 @@ export const metadata: Metadata = {
 export default function ClubLayout({ children }: { children: React.ReactNode }) {
   return (
     <div
-      className={`${display.variable} ${sans.variable} erc-site min-h-screen bg-[#f4f0e6] font-[family-name:var(--font-erc-sans)] text-[#14211b]`}
+      className={`${display.variable} ${sans.variable} min-h-screen bg-[#f4f0e6] font-[family-name:var(--font-erc-sans)] text-[#14211b]`}
     >
       <Nav />
       {children}

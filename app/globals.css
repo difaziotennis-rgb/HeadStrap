@@ -31,15 +31,6 @@
   }
 }
 
-/* Fraunces turns on wonky display forms above ~18pt. Keep the face, use the normal letters. */
-.erc-site {
-  font-optical-sizing: none;
-}
-
-.erc-site [class*="font-erc-display"] {
-  font-optical-sizing: none;
-  font-variation-settings: "opsz" 24, "SOFT" 0, "WONK" 0;
-}
 
 /* Loading spinner animation */
 @keyframes spin {

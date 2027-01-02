@@ -1,12 +1,48 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { JUNIOR_PATH, SPRING_SCHEDULE } from "../club";
+import { JUNIOR_PATH, SPRING_SCHEDULE, type Session } from "../club";
 
 export const metadata: Metadata = { title: "Juniors" };
 
+const DAY_LABELS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
+
+const CLINIC_GROUPS = [
+  { name: "Red Ball", names: ["Red Ball"] },
+  { name: "Orange Ball", names: ["Orange Ball", "Orange Ball Progressive"] },
+  { name: "Green Dot", names: ["Green Dot", "Green Dot Progressive"] },
+  { name: "Yellow Ball", names: ["Yellow Ball", "Youth Yellow Ball", "Yellow Ball Progressive"] },
+  { name: "High Performance", names: ["High Performance Juniors", "High Performance Match Play"] },
+  { name: "Junior Pickleball", names: ["Junior Pickleball Pathway", "Junior Pickleball", "Junior Pickleball Games"] },
+  { name: "Friday Junior Match Play", names: ["Friday Junior Match Play"] },
+  { name: "Junior Team Practice", names: ["Junior Team Practice"] },
+] as const;
+
+function weekOrder(day: number) {
+  return day === 0 ? 7 : day;
+}
+
+function groupSessions(sessions: Session[]) {
+  const used = new Set<string>();
+  const groups: { name: string; rows: Session[] }[] = CLINIC_GROUPS.map((group) => {
+    const rows = sessions
+      .filter((session) => (group.names as readonly string[]).includes(session.name))
+      .sort((a, b) => weekOrder(a.day) - weekOrder(b.day) || a.start.localeCompare(b.start));
+    rows.forEach((session) => used.add(`${session.day}-${session.start}-${session.name}`));
+    return { name: group.name, rows };
+  }).filter((group) => group.rows.length > 0);
+
+  const leftovers = sessions.filter((session) => !used.has(`${session.day}-${session.start}-${session.name}`));
+  if (leftovers.length > 0) {
+    groups.push({ name: "Other junior sessions", rows: leftovers });
+  }
+  return groups;
+}
+
 export default function JuniorsPage() {
   const sessions = SPRING_SCHEDULE.filter((s) => s.audience === "junior");
+  const groups = groupSessions(sessions);
+
   return (
     <main>
       <section className="relative min-h-[42vh] overflow-hidden bg-[#14211b]">
@@ -35,19 +71,37 @@ export default function JuniorsPage() {
           ))}
         </div>
         <h2 className="mt-14 font-[family-name:var(--font-erc-display)] text-[32px]">Weekly junior sessions</h2>
-        <ul className="mt-5 divide-y divide-[#d9d1c1] border border-[#d9d1c1] bg-[#f7f3ea]">
-          {sessions.map((s) => (
-            <li key={`${s.day}-${s.start}-${s.name}`} className="flex flex-wrap items-baseline justify-between gap-2 px-4 py-3">
-              <div>
-                <p className="text-[14px] font-medium">{s.name}</p>
-                <p className="text-[12px] text-[#4d5a52]">
-                  {["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"][s.day]} · {s.start} · {s.level}
-                </p>
-              </div>
-              <p className="text-[13px] font-medium">{s.price}</p>
-            </li>
-          ))}
-        </ul>
+        <div className="mt-5 divide-y divide-[#d9d1c1] border border-[#d9d1c1] bg-[#f7f3ea]">
+          {groups.map((group) => {
+            const ages = [...new Set(group.rows.map((row) => row.level))].join(" · ");
+            return (
+              <section key={group.name} className="px-4 py-4">
+                <div className="flex flex-wrap items-baseline justify-between gap-2">
+                  <h3 className="font-[family-name:var(--font-erc-display)] text-[24px]">{group.name}</h3>
+                  <p className="text-[12px] text-[#6d7a70]">{ages}</p>
+                </div>
+                <ul className="mt-3 space-y-2">
+                  {group.rows.map((session) => (
+                    <li
+                      key={`${session.day}-${session.start}-${session.name}`}
+                      className="flex flex-wrap items-baseline justify-between gap-2 text-[14px]"
+                    >
+                      <p>
+                        <span className="font-medium">{DAY_LABELS[session.day]}</span>
+                        <span className="text-[#4d5a52]">
+                          {" "}
+                          · {session.start}–{session.end}
+                          {session.name !== group.name ? ` · ${session.name}` : ""}
+                        </span>
+                      </p>
+                      <p className="text-[13px] font-medium">{session.price}</p>
+                    </li>
+                  ))}
+                </ul>
+              </section>
+            );
+          })}
+        </div>
         <Link
           href="/new/schedule"
           className="mt-8 inline-flex border border-[#14211b] bg-[#14211b] px-5 py-3 text-[12px] uppercase tracking-[0.16em] text-[#f4f0e6]"
