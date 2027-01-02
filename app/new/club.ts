@@ -33,6 +33,7 @@ export const NAV = [
   { href: "/new/tennis", label: "Tennis" },
   { href: "/new/pickleball", label: "Pickleball" },
   { href: "/new/membership", label: "Membership" },
+  { href: "/new/events", label: "Events" },
   { href: "/new/book", label: "Book" },
 ] as const;
 
@@ -215,5 +216,12 @@ export const EVENTS = [
   { date: "Apr 24", title: "Junior Spring Kickoff", detail: "Pathway evaluations, then a parent evening" },
   { date: "May 15", title: "Friday Night Lights", detail: "Club doubles under the indoor lights" },
   { date: "May 29", title: "Memorial Day Pickleball Classic", detail: "A round robin that runs all afternoon" },
-  { date: "Jun 12", title: "Spring Club Championships", detail: "Tennis and pickleball draws to close the season" },
+  { date: "Jun 8–13", title: "Club Championships", detail: "Men’s singles, women’s singles, doubles, and the junior championship" },
+] as const;
+
+export const CHAMPIONSHIP_DRAWS = [
+  { name: "Men’s singles", detail: "The men’s draw, from first round through the final." },
+  { name: "Women’s singles", detail: "The women’s draw, played across championship week." },
+  { name: "Doubles", detail: "One doubles draw. Partners enter together." },
+  { name: "Junior club championship", detail: "Junior singles for the pathway, from Green Dot through High Performance." },
 ] as const;
