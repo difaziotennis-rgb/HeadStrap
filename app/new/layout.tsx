@@ -7,6 +7,7 @@ import { CLUB } from "./club";
 
 const display = Fraunces({
   subsets: ["latin"],
+  axes: ["opsz", "SOFT", "WONK"],
   variable: "--font-erc-display",
 });
 
@@ -27,7 +28,7 @@ export const metadata: Metadata = {
 export default function ClubLayout({ children }: { children: React.ReactNode }) {
   return (
     <div
-      className={`${display.variable} ${sans.variable} min-h-screen bg-[#f4f0e6] font-[family-name:var(--font-erc-sans)] text-[#14211b]`}
+      className={`${display.variable} ${sans.variable} erc-site min-h-screen bg-[#f4f0e6] font-[family-name:var(--font-erc-sans)] text-[#14211b]`}
     >
       <Nav />
       {children}
@@ -36,7 +37,7 @@ export default function ClubLayout({ children }: { children: React.ReactNode }) 
           <div className="sm:col-span-2">
             <div className="flex items-center gap-3 text-[#d8c7a2]">
               <Mark className="h-12 w-12" />
-              <p className="font-[family-name:var(--font-erc-display)] text-[26px] text-white">{CLUB.name}</p>
+              <p className="font-[family-name:var(--font-erc-display)] text-[26px] leading-[1.2] text-white">{CLUB.name}</p>
             </div>
             <p className="mt-4 max-w-sm text-[14px] leading-relaxed text-[#c9bfb0]">
               Indoor tennis and pickleball on Lower Butcher Road. Open from half past six until ten.

@@ -22,7 +22,7 @@ export function Nav() {
             <Mark className="h-11 w-11 shrink-0" />
             <span className="min-w-0">
               <span className="block text-[10px] uppercase tracking-[0.18em] text-[#6d7a70]">Great Marsh · Ellington</span>
-              <span className="block truncate font-[family-name:var(--font-erc-display)] text-[18px] leading-none sm:text-[20px]">
+              <span className="block font-[family-name:var(--font-erc-display)] text-[18px] leading-[1.2] sm:text-[20px]">
                 {CLUB.name}
               </span>
             </span>
